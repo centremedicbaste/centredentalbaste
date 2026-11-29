@@ -108,6 +108,8 @@ module.exports = function (eleventyConfig) {
   });
 
   eleventyConfig.addPassthroughCopy("./src/css/style.css");
+
+  eleventyConfig.addPassthroughCopy("src/53da5864ad133ed4140cf1eb84f7a6d1.txt"); // IndexNow (pekeseo)
   eleventyConfig.addPassthroughCopy("./src/assets");
   eleventyConfig.addPassthroughCopy("src/pages", "pages");
   eleventyConfig.addPassthroughCopy("src/site.webmanifest");
