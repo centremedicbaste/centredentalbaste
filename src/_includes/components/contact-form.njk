@@ -38,6 +38,21 @@
          en cliente por si la página fuese servida desde otra ruta (alias). ── #}
     <input type="hidden" name="origen" class="js-origen" value="{{ page.url }}">
 
+    {# ── Procedencia del lead (la lee pekeseo de los datos del formulario).
+         Tienen que estar escritos aquí y no añadirse con JavaScript:
+         Netlify Forms solo guarda los campos declarados en el HTML publicado
+         y descarta los demás sin avisar.
+         - pagina-origen   URL de la página; va escrita al construir, así
+                           llega aunque el navegador no ejecute JavaScript.
+         - origen-canal    instagram_ads | instagram | google_ads | google |
+                           doctoralia | topdoctors | web
+         - origen-campana  utm_campaign
+         Los dos últimos los rellena el script de abajo con la PRIMERA fuente
+         de la visita (sessionStorage), no con la última página vista. ── #}
+    <input type="hidden" name="pagina-origen" class="js-pagina-origen" value="{{ global_index.url }}{{ page.url }}">
+    <input type="hidden" name="origen-canal" class="js-origen-canal" value="">
+    <input type="hidden" name="origen-campana" class="js-origen-campana" value="">
+
     <div class="row md:reverse">
         <div class="col-xs-12 col-md-6">
             <div class="row">
@@ -153,9 +168,70 @@
     window.__contactFormsInit = true;
     window.validateForm = function () { return true; }; // compat
 
+    // ── De dónde viene quien nos escribe ────────────────────────────────
+    // Mismo criterio que guilemany.com. Se decide con el primer toque de la
+    // visita (lo que trajo al paciente) y se guarda en sessionStorage para que
+    // navegar por la web no lo pise. Parte de lo que ya guarda atribucion.njk
+    // en 'baste_atrib' y, si no existe, de la URL y el referente actuales.
+    var PROCEDENCIA = (function () {
+        var CLAVE = 'baste_procedencia';
+        try {
+            var guardada = sessionStorage.getItem(CLAVE);
+            if (guardada) return JSON.parse(guardada);
+        } catch (e) {}
+
+        var a = {};
+        try { a = JSON.parse(sessionStorage.getItem('baste_atrib') || 'null') || {}; } catch (e) { a = {}; }
+        if (!a.entrada) {
+            var p = new URLSearchParams(window.location.search);
+            ['utm_source', 'utm_medium', 'utm_campaign', 'gclid', 'fbclid'].forEach(function (k) {
+                if (p.get(k)) a[k] = p.get(k);
+            });
+            try {
+                var h = document.referrer ? new URL(document.referrer).hostname.replace(/^www\./, '') : '';
+                if (h && h !== window.location.hostname.replace(/^www\./, '')) a.referente = h;
+            } catch (e) {}
+        }
+
+        var fuente = String(a.utm_source || '').toLowerCase().trim();
+        var medio = String(a.utm_medium || '').toLowerCase().trim();
+        var refe = String(a.referente || a.buscador || '').toLowerCase();
+        var dePago = Boolean(a.fbclid) || /cpc|ppc|paid|ads|paid_social/.test(medio);
+
+        var canal =
+            /instagram|^ig$/.test(fuente)       ? (dePago ? 'instagram_ads' : 'instagram')
+          : /facebook|^fb$|meta/.test(fuente)   ? (dePago ? 'instagram_ads' : 'instagram')
+          : /google/.test(fuente)               ? (dePago || a.gclid ? 'google_ads' : 'google')
+          : /doctoralia/.test(fuente)           ? 'doctoralia'
+          : /topdoctor/.test(fuente)            ? 'topdoctors'
+          : a.gclid                             ? 'google_ads'
+          : a.fbclid                            ? 'instagram_ads'
+          : fuente                              ? 'web'
+          : /instagram|facebook/.test(refe)     ? 'instagram'
+          : /google|bing|duckduckgo|ecosia|yahoo|brave/.test(refe) ? 'google'
+          : /doctoralia/.test(refe)             ? 'doctoralia'
+          : /topdoctor/.test(refe)              ? 'topdoctors'
+          : 'web';
+
+        var o = { canal: canal, campana: String(a.utm_campaign || '').slice(0, 160) };
+        try { sessionStorage.setItem(CLAVE, JSON.stringify(o)); } catch (e) {}
+        return o;
+    })();
+
+    function ponProcedencia(form) {
+        var pon = function (nombre, valor) {
+            var campo = form.querySelector('[name="' + nombre + '"]');
+            if (campo && valor) campo.value = valor;
+        };
+        pon('pagina-origen', window.location.origin + window.location.pathname);
+        pon('origen-canal', PROCEDENCIA.canal);
+        pon('origen-campana', PROCEDENCIA.campana);
+    }
+
     function initForm(form) {
         var origenInput = form.querySelector('.js-origen') || form.querySelector('[name="origen"]');
         if (origenInput) origenInput.value = window.location.pathname + window.location.search;
+        ponProcedencia(form);
 
         form.addEventListener('submit', function (event) {
             event.preventDefault();
@@ -169,6 +245,7 @@
 
             if (form.dataset.sending === 'true') return;
             form.dataset.sending = 'true';
+            ponProcedencia(form);
             var formData = new FormData(form);
             formData.append('form-name', 'contactformulario');
             var jsonData = {};
