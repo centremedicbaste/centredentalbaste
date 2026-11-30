@@ -1,0 +1,92 @@
+<!-- preheader.njk — Barra de promoción de diciembre (campaña hasta el 31/12/2026).
+     Diseño: marrón de marca del sitio (--c-primary), serif de titulares "golden"
+     y botón recto, según la maqueta de Marta. En móvil toda la barra es pulsable.
+     Pensado para retirarse entero tras la campaña: basta con quitar el include en
+     layout/base.njk y la clase "has-preheader" del <body>. -->
+<style>
+  :root { --ph-h: 48px; }
+  @media (max-width: 767px) { :root { --ph-h: 60px; } }
+
+  /* Empuja hacia abajo el header fijo y el contenido para dejar sitio a la barra. */
+  body.has-preheader #menu-white,
+  body.has-preheader #menu-fixed,
+  body.has-preheader .site-header__shade { top: var(--ph-h); }
+  body.has-preheader [data-scroll-container] { padding-top: var(--ph-h); }
+  body.has-preheader.ph-closed #menu-white,
+  body.has-preheader.ph-closed #menu-fixed,
+  body.has-preheader.ph-closed .site-header__shade { top: 0; }
+  body.has-preheader.ph-closed [data-scroll-container] { padding-top: 0; }
+
+  .preheader {
+    position: fixed; top: 0; left: 0; right: 0;
+    height: var(--ph-h);
+    z-index: 101;
+    background: var(--c-primary);
+    color: #fff;
+    display: flex; align-items: center; justify-content: center;
+    overflow: hidden;
+  }
+  .ph-closed .preheader { display: none; }
+
+  .preheader__bar {
+    display: inline-flex; align-items: center; justify-content: center;
+    gap: 22px;
+    height: 100%;
+    padding: 0 48px;
+    color: #fff; text-decoration: none;
+    white-space: nowrap;
+  }
+  .preheader__msg {
+    font-family: "golden", Georgia, "Times New Roman", serif;
+    font-size: 22px; font-weight: 400; line-height: 1.05; letter-spacing: .005em;
+  }
+  .preheader__msg .ph-date { font-style: normal; }
+  .preheader__cta {
+    flex: 0 0 auto;
+    font-family: "font-regular", Helvetica, Arial, sans-serif;
+    font-size: 11px; font-weight: 600; letter-spacing: .16em; text-transform: uppercase;
+    color: var(--c-primary); background: #fff;
+    padding: 9px 20px; border-radius: 0;
+    line-height: 1;
+  }
+  .preheader__cta-mobile { display: none; }
+
+  .preheader__close {
+    position: absolute; right: 14px; top: 50%; transform: translateY(-50%);
+    width: 36px; height: 36px;
+    display: flex; align-items: center; justify-content: center;
+    background: transparent; border: 0; padding: 0; margin: 0;
+    color: #fff; font-size: 22px; font-weight: 300; line-height: 1;
+    cursor: pointer; z-index: 2;
+  }
+  .preheader__close:hover { opacity: .8; }
+
+  /* Móvil: toda la barra es pulsable y el texto se apila en dos líneas. */
+  @media (max-width: 767px) {
+    .preheader__bar {
+      flex-direction: column; gap: 2px;
+      width: 100%; padding: 6px 44px;
+      white-space: normal; text-align: center;
+    }
+    .preheader__msg { font-size: 15px; line-height: 1.2; }
+    .preheader__msg .ph-date { display: block; }
+    .preheader__msg .ph-date::first-letter { text-transform: uppercase; }
+    .preheader__cta { display: none; }
+    .preheader__cta-mobile {
+      display: inline-block;
+      font-family: "font-regular", Helvetica, Arial, sans-serif;
+      font-size: 11px; font-weight: 600; letter-spacing: .14em; text-transform: uppercase;
+      color: #fff; margin-top: 2px;
+    }
+  }
+</style>
+
+<div class="preheader" id="preheader" role="region" aria-label="Promoción de diciembre">
+  <a class="preheader__bar" href="/agenda/"
+     aria-label="Pide tu cita: 10 % en todos los tratamientos hasta el 31 de diciembre">
+    <span class="preheader__msg">10&nbsp;% en todos los tratamientos <span class="ph-date">hasta el 31 de diciembre</span></span>
+    <span class="preheader__cta">Pide tu cita →</span>
+    <span class="preheader__cta-mobile">Pide cita →</span>
+  </a>
+  <button class="preheader__close" type="button" aria-label="Cerrar aviso" onclick="(function(){try{localStorage.setItem('ph-dec26-closed','1')}catch(e){}document.body.classList.add('ph-closed')})()">×</button>
+</div>

@@ -60,8 +60,10 @@
   {% include 'pixel-meta.njk' %}
 
 </head>
-<body class="contain {{ colorHeader | default('has-light-menu') }} {% if page.url == '/' %}home{% else %}seccion-interior{% endif %}">
+<body class="contain has-preheader {{ colorHeader | default('has-light-menu') }} {% if page.url == '/' %}home{% else %}seccion-interior{% endif %}">
 
+  <script>try{if(localStorage.getItem('ph-dec26-closed')==='1'){document.body.classList.add('ph-closed')}}catch(e){}</script>
+  {% include 'components/preheader.njk' %}
   {% include 'components/header.njk' %}
   
   <div data-scroll-container>
