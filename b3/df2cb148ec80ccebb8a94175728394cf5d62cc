@@ -1,0 +1,49 @@
+src/_data/global_index.json
+  s_34f269dda233a5::t_7d3f89b6fb8515 50
+src/_includes/baseblog.njk
+  s_34f269dda233a5::t_3e2219b03cfbc5 56
+src/_includes/layout/base.njk
+  s_34f269dda233a5::t_7472de7fe19396 66
+src/_includes/onepage/_bloginner.njk
+  s_34f269dda233a5::t_4d0067e1db4b92 83-116
+src/_includes/pages/_index.njk
+  s_34f269dda233a5::t_569e45cd88a8fb 129-137,395,424
+src/_includes/pages/_tratamiento.njk
+  s_34f269dda233a5::t_c936ef17446b99 89-97,152-167,269-277
+src/_includes/templates/local-sant-boi.njk
+  s_34f269dda233a5::t_ad58901ba53f9b 1-14
+src/_includes/templates/respuesta-directa.njk
+  s_34f269dda233a5::t_1e5a545de854ea 1-14
+src/assets/css/style.css
+  s_34f269dda233a5::t_c1590866977036 1
+src/assets/sass/componentes/_landing.scss
+  s_34f269dda233a5::t_7d8689618a962d 699-726
+src/blog/04-urgencias.md
+  s_34f269dda233a5::t_dd0968cdeb1eae 15-29
+src/blog/18-brackets_estéticos.md
+  s_34f269dda233a5::t_90ebe1aa609121 26,28,30
+src/blog/6-dentista_de_urgencias_en_sant_boi_de_llobregat.md
+  s_34f269dda233a5::t_c4c7cfcf11a6dd 5-7
+src/templates/sitemap.njk
+  s_34f269dda233a5::t_0bdd022c1071fb 8
+src/tratamientos/implantologia.md
+  s_34f269dda233a5::t_21ab56e80b13a1 39-43,57-58
+src/tratamientos/ortodoncia.md
+  s_34f269dda233a5::t_d695a2b0b3a59d 21,39-58,64-69,74-75
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "b3df2cb148ec80ccebb8a94175728394cf5d62cc",
+  "prompts": {},
+  "sessions": {
+    "s_34f269dda233a5": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "026753f2-9c40-423d-9f18-e038ddf54d1c",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "Manuel Ruiz Redondo <manuelruizredondo@gmail.com>"
+    }
+  }
+}
