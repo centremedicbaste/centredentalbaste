@@ -1,6 +1,6 @@
 ---
 subtitle: ""
-title: "Dentista de urgencias en Sant Boi de Llobregat"
+title: "Tipos de prótesis dentales: claves para una sonrisa excelente"
 permalink: /blog/tipos-protesis-dentales-claves-una-sonrisa-excelente/
 descripcion: "Descubre los diversos tipos de prótesis dentales: fijas y removibles. Aprende sus ventajas, usos y cuidados para recuperar la estética y funcionalidad de tu sonrisa."
 metaTitle: "Tipos de prótesis dentales | Sant Boi | Centre Dental Basté"

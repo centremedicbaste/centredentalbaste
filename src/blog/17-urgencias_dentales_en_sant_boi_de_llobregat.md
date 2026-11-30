@@ -81,8 +81,4 @@ El servicio de **urgencias dentales en Sant Boi de Llobregat** está para tratar
 
 ### No lo olvides, si en algún momento tienes alguna situación de urgencia dental, contacta con Centre Dental Basté, nuestro servicio de **urgencias dentales en Sant Boi de Llobregat**.
 
-
-
- 
-
-
+> Toda la información sobre cómo te atendemos y cómo pedir cita urgente está en nuestra página de [dentista de urgencias en Sant Boi de Llobregat](/blog/dentista-urgencias-sant-boi-de-llobregat/).

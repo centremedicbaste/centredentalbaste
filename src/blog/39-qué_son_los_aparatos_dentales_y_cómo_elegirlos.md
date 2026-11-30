@@ -3,8 +3,8 @@ subtitle: ""
 title: "Qué son los aparatos dentales y cómo elegirlos" 
 permalink: /blog/que-son-los-aparatos-dentales-y-como-elegirlos/
 descripcion: ""
-metaTitle: "Qué son los aparatos dentales y cómo elegirlos"
-metaDescription: "Brackets metálicos, estéticos, linguales e Invisalign: ventajas e inconvenientes de cada aparato y cómo elegir según edad, caso y presupuesto."
+metaTitle: "Tipos de aparatos dentales y cómo elegir tu aparato dental"
+metaDescription: "Brackets metálicos, estéticos o linguales y alineadores invisibles: qué aparato dental conviene según edad, caso y presupuesto. Ortodoncia en Sant Boi."
 metaKeywords: ""
 metaRobots: "index, follow"
 date: 2021-09-17T04:25:21+00:00
@@ -19,7 +19,7 @@ imageAlt:
 Descubre los diferentes tipos de aparatos dentales que existen actualmente, sus beneficios e inconvenientes y cómo elegir el mejor para ti
 
 
-Cuando los dientes y huesos de la boca no están bien colocados, vamos a necesitar una **ortodoncia y que nos coloquen un aparato** que poco a poco corrija su posición. En Centre Dental Baste somos un grupo de [Dentistas en Sant Boi de Llobregat](http://centredentalbaste.com/) Esto es lo que comúnmente llamamos **aparatos dentales** y los hay de varios tipos y características.
+Cuando los dientes y huesos de la boca no están bien colocados, vamos a necesitar una **[ortodoncia](/tratamientos/ortodoncia-dental/) y que nos coloquen un aparato** que poco a poco corrija su posición. En Centre Dental Baste somos un grupo de [Dentistas en Sant Boi de Llobregat](/). Esto es lo que comúnmente llamamos **aparatos dentales** y los hay de varios tipos y características.
 
 Hay varias opciones para hacerse un tratamiento de ortodoncia y saber cuál es la mejor dependerá de **varios factores**: la edad del paciente, la gravedad y complejidad del caso, la importancia que cada persona dé a la estética y, por supuesto, el presupuesto del que disponga.
 

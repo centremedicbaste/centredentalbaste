@@ -26,24 +26,31 @@ colorHeader: has-light-menu
       "postalCode": "08830",
       "addressCountry": "ES"
     }
-  }{% if faq %},
-  "mainEntity": {
-    "@type": "FAQPage",
-    "mainEntity": [
-      {% for item in faq %}
-      {
-        "@type": "Question",
-        "name": {{ item.question | dump | safe }},
-        "acceptedAnswer": {
-          "@type": "Answer",
-          "text": {{ item.answer | dump | safe }}
-        }
-      }{% if not loop.last %},{% endif %}
-      {% endfor %}
-    ]
-  }{% endif %}
+  }
 }
 </script>
+{# FAQPage va como entidad propia de la página y no colgada del
+   MedicalProcedure: así es como Google y los buscadores de IA la leen. #}
+{% if faq %}
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {% for item in faq %}
+    {
+      "@type": "Question",
+      "name": {{ item.question | dump | safe }},
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": {{ item.answer | dump | safe }}
+      }
+    }{% if not loop.last %},{% endif %}
+    {% endfor %}
+  ]
+}
+</script>
+{% endif %}
 
 {% set heroBg = heroImage if heroImage else (('/assets/static/images' + introCta_image) if introCta_image else '/assets/static/images/clinica-1.webp') %}
 

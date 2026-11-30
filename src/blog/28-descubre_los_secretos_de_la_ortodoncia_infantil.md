@@ -3,8 +3,8 @@ subtitle: ""
 title: "Descubre los secretos de la ortodoncia infantil"
 permalink: /blog/descubre-los-secretos-de-la-ortodoncia-infantil/
 descripcion: ""
-metaTitle: "Ortodoncia infantil en Sant Boi de Llobregat"
-metaDescription: "Por qué importa la ortodoncia infantil y cómo un diagnóstico temprano corrige malformaciones en niños. Odontopediatría en Sant Boi de Llobregat."
+metaTitle: "Ortodoncia infantil: cuándo empezar y tipos de aparatos"
+metaDescription: "A qué edad hacer la primera revisión de ortodoncia, qué hábitos causan maloclusión y qué aparatos se usan en niños. Ortodoncia infantil en Sant Boi."
 metaKeywords: ""
 metaRobots: "index, follow"
 date: 2021-11-21T14:18:58+00:00
@@ -16,7 +16,7 @@ imageAlt:
 ---
 
 
-**Los habitantes de Sant Boi del Llobregat tenéis a vuestro alcance a grandes profesionales de la salud dental**. Disponéis de una clínica dental especializada en [odontopediatria](http://centredentalbaste.com/tratamientos/odontologia-infantil-sant-boi-de-llobregat/).
+**Los habitantes de Sant Boi del Llobregat tenéis a vuestro alcance a grandes profesionales de la salud dental**. Disponéis de una clínica dental especializada en [odontopediatría](/tratamientos/odontologia-infantil-sant-boi-de-llobregat/) y en [ortodoncia infantil](/tratamientos/ortodoncia-dental/).
 
 
 Es todo un arte. En esta etapa es recomendable realizarla, pues los huesos se encuentran en pleno crecimiento. **¿Por qué y cómo efectuarla?**
@@ -91,6 +91,8 @@ No aptos para adultos, su eficiencia radica en el tiempo que se lleven puestos. 
 
 
 Los **fijos son los conocidos brackets**. Van pegados a cada diente. A través de ellos se consigue una oclusión ideal. Se controla, así, la posición de cada uno de los dientes. Una de sus ventajas, además de las nombradas, es que puedes elegir el tipo de material. Bien metálicos o de porcelana, siendo estos últimos cada vez más empleados por un tema de estética.
+
+Si quieres que valoremos a tu hijo, en Centre Dental Basté te explicamos qué opción le conviene dentro de nuestra [ortodoncia en Sant Boi de Llobregat](/tratamientos/ortodoncia-dental/) para niños y adultos.
 
 
  

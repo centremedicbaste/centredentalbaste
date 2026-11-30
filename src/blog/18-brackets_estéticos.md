@@ -3,8 +3,8 @@ subtitle: ""
 title: "Brackets estéticos"
 permalink: /blog/brackets-esteticos/
 descripcion: ""
-metaTitle: "Brackets estéticos | corrige tu sonrisa discretamente"
-metaDescription: "Tipos de brackets estéticos (plástico, cerámica y zafiro): ventajas de cada uno y cómo elegir para alinear la sonrisa sin que se noten."
+metaTitle: "Brackets estéticos: tipos (zafiro, cerámica) y cómo elegir"
+metaDescription: "Brackets estéticos de zafiro, cerámica o plástico: en qué se diferencian, qué ventajas tienen y cómo elegir. Ortodoncia estética en Sant Boi."
 metaKeywords: "Brackets estéticos, ortodoncia, zafiro, cerámica, plástico, corrección dental, estética dental, tipos de brackets"
 metaRobots: "index, follow"
 date: 2021-01-24T15:01:58+00:00
@@ -42,5 +42,7 @@ Por último, tenemos esta opción considerada la más estética ya que son compl
 #### **¿Cómo elegir el tipo de brackets estéticos que mejor va conmigo?**
 
 Eso dependerá de una serie de factores como el estado de nuestros incisivos, el presupuesto que manejemos… Déjate asesorar por una clínica odontológica como la nuestra para encontrar la mejor solución.
+
+En Centre Dental Basté hacemos [ortodoncia con brackets estéticos de zafiro en Sant Boi de Llobregat](/tratamientos/ortodoncia-dental/), además de brackets metálicos, ortodoncia lingual y [ortodoncia invisible con alineadores SureSmile](/invisalign-sant-boi-llobregat-barcelona/). En la primera visita de revisión y presupuesto el ortodoncista estudia tu caso y te recomienda la opción que mejor encaja contigo.
 
 
