@@ -2,6 +2,9 @@
 subtitle: ""
 title: "Dentista de urgencias en Sant Boi de Llobregat"
 permalink: /blog/dentista-de-urgencias-en-sant-boi-de-llobregat/
+# Mismo texto que /blog/dentista-urgencias-sant-boi-de-llobregat/: se declara
+# esa como canónica para que Google no reparta la búsqueda entre las dos.
+canonical: /blog/dentista-urgencias-sant-boi-de-llobregat/
 descripcion: ""
 metaTitle: "Dentista de urgencias en Sant Boi de Llobregat"
 metaDescription: "Dentista de urgencias en Sant Boi de Llobregat. Atendemos sangrados, dolores severos y pérdidas dentales. Atención inmediata en Centre Dental Basté."

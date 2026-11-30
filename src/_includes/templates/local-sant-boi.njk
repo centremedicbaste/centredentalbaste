@@ -1,0 +1,14 @@
+<!-- local-sant-boi.njk -->
+{# ── La clínica en Sant Boi: dirección, horario y cómo llegar ───────────
+   Mismos datos que la ficha de Google y el schema de la home (NAP). Se
+   activa con «local: true» en el frontmatter. #}
+<div class="local-sant-boi">
+  <h2 class="local-sant-boi__title">{{ local_titulo | default('Cómo llegar a Centre Dental Basté en Sant Boi') }}</h2>
+  <ul class="local-sant-boi__list">
+    <li><strong>Dirección:</strong> Carrer Riera Basté, 18-20 bajos, 08830 Sant Boi de Llobregat (Barcelona).</li>
+    <li><strong>Horario:</strong> {{ global_index.horario }}.</li>
+    <li><strong>Teléfono:</strong> <a href="tel:{{ global_index.telefono | replace(' ', '') }}">{{ global_index.telefono | replace('+34 ', '') }}</a>{% if global_index.whatsapp %} · <strong>WhatsApp:</strong> <a href="https://wa.me/{{ global_index.whatsapp | replace('+', '') }}" target="_blank" rel="noopener">escríbenos</a>{% endif %}.</li>
+    <li><strong>Cómo llegar:</strong> <a href="{{ global_index.google_ficha }}" target="_blank" rel="noopener">abre la ruta en Google Maps</a>.</li>
+  </ul>
+  <p class="local-sant-boi__zona">Atendemos a pacientes de Sant Boi de Llobregat, Viladecans, Cornellà de Llobregat, El Prat de Llobregat, Sant Joan Despí y el resto del Baix Llobregat.</p>
+</div>

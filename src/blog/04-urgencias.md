@@ -12,6 +12,21 @@ fecha: 2022-05-31T09:00:23+00:00
 tags: [post]
 image: 6-dentista-urgencias-clinica.webp
 imageAlt: 
+respuesta_pregunta: "¿Atendéis urgencias dentales en Sant Boi de Llobregat?"
+respuesta: "Sí. En Centre Dental Basté, en Sant Boi de Llobregat, atendemos urgencias dentales, seas paciente de la clínica o no. Son urgencias el dolor de muelas fuerte, el sangrado continuo en la boca, la inflamación o el flemón por una infección y la rotura o la pérdida de un diente por un golpe; también que se rompa una funda o se despegue un bracket. Llámanos al 936 354 025, de lunes a viernes de 9:00 a 20:00: te buscamos cita lo antes posible y el dentista valora qué hacer. En la consulta, lo primero es detener el dolor o el sangrado, con una reparación temporal o drenando y limpiando la zona si hay infección. Después te damos una cita para completar el tratamiento cuanto antes. Estamos en Carrer Riera Basté, 18-20, en Sant Boi."
+local: true
+local_titulo: "Dónde atendemos tu urgencia dental en Sant Boi"
+faq:
+  - question: "¿Qué se considera una urgencia dental?"
+    answer: "El dolor de dientes severo, el sangrado continuo en la boca y el daño o la pérdida de un diente por un golpe. También las infecciones, como la inflamación de la pulpa, la pericoronaritis al salir una muela del juicio o un flemón, y los traumatismos: un diente fracturado, un sangrado tras una extracción que dura más de lo habitual, la rotura de una funda, un bracket despegado o una luxación de la mandíbula."
+  - question: "¿Atendéis urgencias si no soy paciente de la clínica?"
+    answer: "Sí. Si tienes cualquier incidencia dental, llámanos aunque no seas paciente de Centre Dental Basté y te buscamos una cita con el dentista lo antes posible."
+  - question: "¿Qué hacéis cuando llego con una urgencia?"
+    answer: "El dentista evalúa la situación y hace todo lo posible para detener el sangrado o el dolor. Puede ser una reparación dental temporal o, si hay una infección o una llaga en las encías, drenar y limpiar la zona a fondo. Una vez resuelta la urgencia, planificamos una cita lo antes posible para completar el tratamiento."
+  - question: "¿En qué horario atendéis urgencias?"
+    answer: "En el horario de la clínica, de lunes a viernes, de 9:00 a 20:00. Llámanos al 936 354 025 y te daremos cita lo antes posible."
+  - question: "¿Dónde está la clínica?"
+    answer: "En Carrer Riera Basté, 18-20 bajos, 08830 Sant Boi de Llobregat (Barcelona). Atendemos a pacientes de Sant Boi y del resto del Baix Llobregat."
 
 ---
 

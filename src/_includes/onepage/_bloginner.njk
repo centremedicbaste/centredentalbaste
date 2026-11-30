@@ -80,7 +80,40 @@ layout: baseblog.njk
   {% endif %}
   {% endfor %}
 
-  <div class="mb-120 mt-64">{{ content | safe  }}</div>
+  {% if respuesta %}<div class="mt-40">{% include "templates/respuesta-directa.njk" %}</div>{% endif %}
+
+  <div class="{% if faq or local %}mb-64{% else %}mb-120{% endif %} mt-64">{{ content | safe  }}</div>
+
+  {% if local %}<div class="mb-64">{% include "templates/local-sant-boi.njk" %}</div>{% endif %}
+
+  {% if faq %}
+  <div class="mb-120">
+    <h2>Preguntas frecuentes</h2>
+    <div class="aof-faq">
+      {% for item in faq %}
+      <details class="aof-faq__item"{% if loop.first %} open{% endif %}>
+        <summary class="aof-faq__q">{{ item.question }}</summary>
+        <div class="aof-faq__a">{{ item.answer }}</div>
+      </details>
+      {% endfor %}
+    </div>
+  </div>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {% for item in faq %}
+      {
+        "@type": "Question",
+        "name": {{ item.question | dump | safe }},
+        "acceptedAnswer": { "@type": "Answer", "text": {{ item.answer | dump | safe }} }
+      }{% if not loop.last %},{% endif %}
+      {% endfor %}
+    ]
+  }
+  </script>
+  {% endif %}
 
 
 

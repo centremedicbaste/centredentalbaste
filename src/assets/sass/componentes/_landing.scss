@@ -696,3 +696,31 @@
   white-space: nowrap;
   border: 0;
 }
+
+/* Respuesta directa: el párrafo que contesta la pregunta principal de la
+   página, arriba del todo, para que se lea (y se cite) sin buscarlo. */
+.respuesta-directa {
+  border-left: 4px solid var(--c-primary, #957059);
+  background: #f8f3ef;
+  padding: 24px 24px 24px 28px;
+}
+.respuesta-directa .respuesta-directa__q {
+  font-size: 22px;
+  line-height: 1.3;
+  margin: 8px 0 12px;
+}
+.respuesta-directa .respuesta-directa__a {
+  font-size: 17px;
+  line-height: 1.7;
+  margin: 0;
+}
+
+/* Bloque local: dirección, horario y cómo llegar. */
+.local-sant-boi .local-sant-boi__title { font-size: 22px; line-height: 1.3; margin: 0 0 16px; }
+.local-sant-boi__list { list-style: none; padding: 0; margin: 0 0 16px; }
+.local-sant-boi__list li { padding: 8px 0; border-bottom: 1px solid #e9e6e1; line-height: 1.6; }
+.local-sant-boi__zona { color: #666; line-height: 1.7; margin: 0; }
+.local-sant-boi a, .guias-relacionadas a { color: inherit; text-decoration: underline; text-underline-offset: 3px; }
+
+.guias-relacionadas ul { padding-left: 20px; }
+.guias-relacionadas li { margin-bottom: 10px; line-height: 1.6; }
