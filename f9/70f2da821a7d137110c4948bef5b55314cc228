@@ -1,0 +1,19 @@
+seo/plan-2026-12.md
+  s_34f269dda233a5::t_2b82efe805bce8 1-95
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "f970f2da821a7d137110c4948bef5b55314cc228",
+  "prompts": {},
+  "sessions": {
+    "s_34f269dda233a5": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "026753f2-9c40-423d-9f18-e038ddf54d1c",
+        "model": "unknown"
+      },
+      "human_author": "Manuel Ruiz Redondo <manuelruizredondo@gmail.com>"
+    }
+  }
+}
