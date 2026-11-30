@@ -1,11 +1,14 @@
 <!-- preheader.njk — Barra de promoción de diciembre (campaña hasta el 31/12/2026).
-     Diseño: marrón de marca del sitio (--c-primary), serif de titulares "golden"
-     y botón recto, según la maqueta de Marta. En móvil toda la barra es pulsable.
+     Diseño según la maqueta de Marta (variante "Marrón Basté · botón blanco"), con
+     el marrón de marca del sitio (--c-primary), la serif de titulares "golden" y
+     botón recto. Escritorio: frase + botón centrados y una × para cerrar.
+     Móvil: toda la barra es pulsable, texto a la izquierda en dos líneas y botón
+     a la derecha (sin ×, como en la maqueta).
      Pensado para retirarse entero tras la campaña: basta con quitar el include en
-     layout/base.njk y la clase "has-preheader" del <body>. -->
+     layout/base.njk y baseblog.njk, y la clase "has-preheader" del <body>. -->
 <style>
   :root { --ph-h: 48px; }
-  @media (max-width: 767px) { :root { --ph-h: 60px; } }
+  @media (max-width: 767px) { :root { --ph-h: 56px; } }
 
   /* Empuja hacia abajo el header fijo y el contenido para dejar sitio a la barra. */
   body.has-preheader #menu-white,
@@ -19,65 +22,73 @@
 
   .preheader {
     position: fixed; top: 0; left: 0; right: 0;
-    height: var(--ph-h);
+    height: 48px;
     z-index: 101;
     background: var(--c-primary);
     color: #fff;
     display: flex; align-items: center; justify-content: center;
-    overflow: hidden;
   }
   .ph-closed .preheader { display: none; }
 
+  /* Escritorio: frase y botón centrados, × a la derecha. */
   .preheader__bar {
     display: inline-flex; align-items: center; justify-content: center;
-    gap: 22px;
+    gap: 24px;
     height: 100%;
-    padding: 0 48px;
+    padding: 0 64px;
     color: #fff; text-decoration: none;
     white-space: nowrap;
   }
   .preheader__msg {
     font-family: "golden", Georgia, "Times New Roman", serif;
-    font-size: 22px; font-weight: 400; line-height: 1.05; letter-spacing: .005em;
+    font-size: 22px; font-weight: 400; line-height: 1;
   }
-  .preheader__msg .ph-date { font-style: normal; }
-  .preheader__cta {
+  .preheader__cta,
+  .preheader__cta-mobile {
     flex: 0 0 auto;
     font-family: "font-regular", Helvetica, Arial, sans-serif;
-    font-size: 11px; font-weight: 600; letter-spacing: .16em; text-transform: uppercase;
+    font-size: 11px; font-weight: 500; letter-spacing: .2em; text-transform: uppercase;
     color: var(--c-primary); background: #fff;
     padding: 9px 20px; border-radius: 0;
-    line-height: 1;
+    line-height: 1; white-space: nowrap;
   }
   .preheader__cta-mobile { display: none; }
 
   .preheader__close {
-    position: absolute; right: 14px; top: 50%; transform: translateY(-50%);
-    width: 36px; height: 36px;
+    position: absolute; right: 20px; top: 50%; transform: translateY(-50%);
+    width: 44px; height: 44px;
     display: flex; align-items: center; justify-content: center;
     background: transparent; border: 0; padding: 0; margin: 0;
-    color: #fff; font-size: 22px; font-weight: 300; line-height: 1;
+    color: #fff; font-size: 20px; font-weight: 300; line-height: 1;
     cursor: pointer; z-index: 2;
   }
   .preheader__close:hover { opacity: .8; }
 
-  /* Móvil: toda la barra es pulsable y el texto se apila en dos líneas. */
+  /* Móvil: toda la barra pulsable, texto a la izquierda en dos líneas,
+     botón a la derecha y sin ×. */
   @media (max-width: 767px) {
+    .preheader { height: auto; min-height: 56px; }
     .preheader__bar {
-      flex-direction: column; gap: 2px;
-      width: 100%; padding: 6px 44px;
-      white-space: normal; text-align: center;
+      display: flex; flex-direction: row;
+      align-items: center; justify-content: space-between;
+      gap: 12px;
+      width: 100%; height: auto; min-height: 56px;
+      padding: 8px 16px; box-sizing: border-box;
+      white-space: normal; text-align: left;
     }
-    .preheader__msg { font-size: 15px; line-height: 1.2; }
-    .preheader__msg .ph-date { display: block; }
-    .preheader__msg .ph-date::first-letter { text-transform: uppercase; }
-    .preheader__cta { display: none; }
-    .preheader__cta-mobile {
-      display: inline-block;
+    .preheader__msg {
+      display: flex; flex-direction: column; gap: 3px;
+      font-size: 19px; line-height: 1;
+    }
+    .preheader__msg .ph-date {
+      display: block;
       font-family: "font-regular", Helvetica, Arial, sans-serif;
-      font-size: 11px; font-weight: 600; letter-spacing: .14em; text-transform: uppercase;
-      color: #fff; margin-top: 2px;
+      font-size: 10px; font-weight: 400; letter-spacing: .2em; text-transform: uppercase;
+      line-height: 1.2;
     }
+    .preheader__cta { display: none; }
+    .preheader__cta-mobile { display: inline-block; letter-spacing: .16em; padding: 9px 14px; }
+    .preheader__close { display: none; }
   }
 </style>
 
@@ -90,3 +101,19 @@
   </a>
   <button class="preheader__close" type="button" aria-label="Cerrar aviso" onclick="(function(){try{localStorage.setItem('ph-dec26-closed','1')}catch(e){}document.body.classList.add('ph-closed')})()">×</button>
 </div>
+<script>
+  /* Ajusta el hueco del header a la altura real de la barra (por si el texto
+     parte en dos líneas en pantallas estrechas). */
+  (function () {
+    var bar = document.getElementById('preheader');
+    if (!bar) return;
+    function fit() {
+      if (document.body.classList.contains('ph-closed')) return;
+      var h = bar.offsetHeight;
+      if (h) document.documentElement.style.setProperty('--ph-h', h + 'px');
+    }
+    fit();
+    window.addEventListener('resize', fit);
+    window.addEventListener('load', fit);
+  })();
+</script>
