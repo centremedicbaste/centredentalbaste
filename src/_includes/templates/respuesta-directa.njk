@@ -1,0 +1,14 @@
+<!-- respuesta-directa.njk -->
+{# ── Respuesta directa ─────────────────────────────────────────────────
+   Contesta arriba del todo, en un párrafo de 130-170 palabras, la pregunta
+   principal de la página. Es el trozo que Google y los buscadores de IA
+   pueden citar tal cual, así que solo lleva datos que ya están en la web.
+
+   Variables (frontmatter): respuesta_pregunta, respuesta. #}
+{% if respuesta %}
+<div class="respuesta-directa">
+  <span class="aof-eyebrow">En resumen</span>
+  <h2 class="respuesta-directa__q">{{ respuesta_pregunta }}</h2>
+  <p class="respuesta-directa__a">{{ respuesta | safe }}</p>
+</div>
+{% endif %}

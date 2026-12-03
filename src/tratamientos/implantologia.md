@@ -36,6 +36,11 @@ contacta_6_title: ""
 contacta_6_subtitle: ""
 banner_button: ""
 
+respuesta_pregunta: "¿Cómo son los implantes dentales en Centre Dental Basté?"
+respuesta: "Un implante dental es una raíz artificial de titanio que sustituye la raíz del diente perdido y sobre la que se coloca la corona o la prótesis. En Centre Dental Basté, en Sant Boi de Llobregat, reponemos desde un solo diente, con implantes unitarios, hasta la dentadura completa: fija sobre 4, 6 u 8 implantes, o extraíble sobre 2, 4 o 6 implantes para poder limpiarla. Con la técnica All-on-4 y All-on-6 se pueden llevar dientes fijos en 24-48 horas. Somos centro de referencia en casos complejos de implantología en Cataluña: maxilares con poco hueso, regeneración ósea e implantes personalizados a medida, con marcas como Avinent y Phibo. La intervención se hace con anestesia local. La primera visita, con revisión y presupuesto, cuesta 60 € y se descuenta del tratamiento. Estamos en Carrer Riera Basté, 18-20, y atendemos de lunes a viernes, de 9:00 a 20:00."
+
+local: true
+
 faq:
   - question: "¿Es compleja la intervención de implantes dentales y cómo es el postoperatorio?"
     answer: "Es una intervención sencilla y rutinaria realizada bajo anestesia local por un especialista. El postoperatorio supone menos molestias que otras intervenciones menores en odontología. En Centre Dental Basté utilizamos implantología computerizada para una cirugía mínimamente invasiva."
@@ -49,6 +54,8 @@ faq:
     answer: "No, los implantes de titanio puro tienen neutralidad gustativa. No modifican el sabor de las comidas ni producen sabor metálico."
   - question: "¿Son los implantes la mejor solución para dientes ausentes?"
     answer: "Sí, los implantes son la mejor solución actual para reponer piezas ausentes. Son cómodos, duraderos y lo más parecido a un diente natural. Se adaptan a distintas necesidades: desde una pieza hasta la dentadura completa."
+  - question: "¿Dónde ponéis implantes dentales en Sant Boi y qué horario tenéis?"
+    answer: "En Centre Dental Basté, Carrer Riera Basté, 18-20 bajos, 08830 Sant Boi de Llobregat (Barcelona). Atendemos de lunes a viernes, de 9:00 a 20:00, a pacientes de Sant Boi, del Baix Llobregat, de Barcelona y del resto de Cataluña. La primera visita, con revisión y presupuesto, cuesta 60 € y se descuenta del tratamiento."
 
 ---
 ___

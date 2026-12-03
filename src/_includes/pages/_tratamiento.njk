@@ -86,6 +86,15 @@ colorHeader: has-light-menu
   </div>
 </section>
 
+<!-- ══ 1b · RESPUESTA DIRECTA (opcional, frontmatter respuesta) ══ -->
+{% if respuesta %}
+<section class="aof-split front-section" style="padding-bottom:0" data-scroll-section>
+  <div class="container-3 mx-auto">
+    {% include "templates/respuesta-directa.njk" %}
+  </div>
+</section>
+{% endif %}
+
 <!-- ══ 2 · BARRA DE CONFIANZA (compartida) ═══════════════════════ -->
 {% include "templates/trust-bar.njk" %}
 
@@ -139,6 +148,22 @@ colorHeader: has-light-menu
     </div>
   </div>
 </section>
+
+<!-- ══ 3a · GUÍAS RELACIONADAS (opcional, frontmatter guias) ════ -->
+{% if guias %}
+<section class="aof-split bg-clear front-section" data-scroll-section>
+  <div class="container-3 mx-auto">
+    <div class="guias-relacionadas">
+      <h2 class="fluid-6-l c-accent mb-16">{{ guias_titulo | default('Guías para resolver tus dudas') }}</h2>
+      <ul>
+        {% for g in guias %}
+        <li><a href="{{ g.url }}">{{ g.titulo }}</a>{% if g.desc %}: {{ g.desc }}{% endif %}</li>
+        {% endfor %}
+      </ul>
+    </div>
+  </div>
+</section>
+{% endif %}
 
 <!-- ══ 3b · PASOS PREVIOS A LA INTERVENCIÓN (tratamientos complejos) ══ -->
 {% include "templates/preparacion.njk" %}
@@ -237,6 +262,15 @@ colorHeader: has-light-menu
       </details>
       {% endfor %}
     </div>
+  </div>
+</section>
+{% endif %}
+
+<!-- ══ 9b · LA CLÍNICA EN SANT BOI (opcional, frontmatter local) ══ -->
+{% if local %}
+<section class="aof-split front-section" data-scroll-section>
+  <div class="container-3 mx-auto">
+    {% include "templates/local-sant-boi.njk" %}
   </div>
 </section>
 {% endif %}

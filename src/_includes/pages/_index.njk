@@ -126,6 +126,15 @@ colorHeader: has-light-menu
   </div>
 </section>
 
+<!-- ══ 3b · RESPUESTA DIRECTA: DENTISTA EN SANT BOI ═══════════════ -->
+<section class="front-section pb-64" data-scroll-section>
+  <div class="container-3 mx-auto">
+    {% set respuesta_pregunta = "¿Buscas dentista en Sant Boi de Llobregat?" %}
+    {% set respuesta = "Centre Dental Basté es una clínica dental de Sant Boi de Llobregat con más de 25 años de experiencia, en Carrer Riera Basté, 18-20. Reunimos a todos los especialistas y tratamientos en el mismo centro: implantes dentales y casos complejos de implantología, All-on-4, ortodoncia con brackets y alineadores invisibles SureSmile, estética dental, periodoncia, endodoncia, prótesis y odontopediatría, con tecnología 3D y laboratorio digital propio. La primera visita, con revisión y presupuesto, cuesta 60 € y se descuenta del tratamiento, que puedes financiar sin intereses. Atendemos de lunes a viernes, de 9:00 a 20:00, y también urgencias dentales: llámanos al 936 354 025 y te damos cita lo antes posible. Vienen pacientes de Sant Boi, Viladecans, Cornellà, El Prat, Sant Joan Despí y todo el Baix Llobregat, y en Google nos valoran con un 4,8 sobre 5 en más de 950 reseñas." %}
+    {% include "templates/respuesta-directa.njk" %}
+  </div>
+</section>
+
 <!-- ══ 4 · TRATAMIENTOS ══════════════════════════════════════════ -->
 <section class="aof-split bg-clear front-section" data-scroll-section>
   <div class="container-global mx-auto">
@@ -383,7 +392,7 @@ colorHeader: has-light-menu
       </details>
       <details class="aof-faq__item">
         <summary class="aof-faq__q">¿Dónde estáis y qué horario tenéis?</summary>
-        <div class="aof-faq__a">Estamos en Carrer Riera Basté, 18-20, Sant Boi de Llobregat (Barcelona). Atendemos de lunes a viernes; pide tu cita por teléfono o por el formulario.</div>
+        <div class="aof-faq__a">Estamos en Carrer Riera Basté, 18-20, Sant Boi de Llobregat (Barcelona). Atendemos de lunes a viernes, de 9:00 a 20:00; pide tu cita por teléfono o por el formulario. <a href="{{ global_index.google_ficha }}" class="link-line" target="_blank" rel="noopener">Cómo llegar en Google Maps</a>.</div>
       </details>
       <details class="aof-faq__item">
         <summary class="aof-faq__q">¿Atendéis urgencias dentales?</summary>
@@ -412,7 +421,7 @@ colorHeader: has-light-menu
     {
       "@type": "Question",
       "name": "¿Dónde estáis y qué horario tenéis?",
-      "acceptedAnswer": { "@type": "Answer", "text": "Estamos en Carrer Riera Basté, 18-20, Sant Boi de Llobregat (Barcelona). Atendemos de lunes a viernes; pide tu cita por teléfono o por el formulario." }
+      "acceptedAnswer": { "@type": "Answer", "text": "Estamos en Carrer Riera Basté, 18-20, Sant Boi de Llobregat (Barcelona). Atendemos de lunes a viernes, de 9:00 a 20:00; pide tu cita por teléfono o por el formulario." }
     },
     {
       "@type": "Question",

@@ -63,7 +63,7 @@
   <link rel="preconnect" href="https://www.google.com">
   <link rel="stylesheet" href="/assets/css/style.css" />
   <!-- SEO y Open Graph -->
-  <link rel="canonical" href="{{ global_index.url }}{{ (page.url | url) | lower }}" />
+  <link rel="canonical" href="{{ global_index.url }}{{ (canonical or (page.url | url)) | lower }}" />
   {% if page.url == '/' %}
   <script type="application/ld+json">
   {
