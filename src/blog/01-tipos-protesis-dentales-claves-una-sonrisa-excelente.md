@@ -16,8 +16,6 @@ imageAlt:
 ---
 
 
-## Tipos de prótesis dentales: claves para una sonrisa excelente
-
 **Sant Boi de Llobregat alberga a tu profesional de la estética dental.** Los santboianos podéis disfrutar de una clínica donde encontrar los **diversos tipos de [prótesis dentales](/tratamientos/protesis/): básicamente, fijas y removibles.**  
 **Luciréis una gran sonrisa y mejoraréis vuestra función bucal, tras un tratamiento personalizado.**
 
