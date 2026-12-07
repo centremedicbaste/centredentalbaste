@@ -1,6 +1,7 @@
 ---
 layout: pages/_tratamiento.njk
 preparacion: true
+preparacion_nota: 'Recibes un presupuesto claro y sin sorpresas, con opciones de financiación a tu medida. Si quieres conocer los factores que pueden variar el presupuesto, consulta <a href="/blog/las-claves-en-el-precio-de-los-implantes-dentales/">qué influye en el precio de los implantes</a>.'
 listado_image: /assets/static/images/blog/2-implantes-dentales.webp
 ilustracion: /assets/static/images/tratamientos-ilustraciones/implante-dental-anclaje-en-hueso.gif
 permalink: /tratamientos/implantes-dentales-sant-boi-de-llobregat/
@@ -47,7 +48,7 @@ faq:
   - question: "¿Cualquier persona puede ponerse implantes dentales independientemente de su edad?"
     answer: "Los implantes se pueden colocar a partir de los 16 años en mujeres y 18 en hombres, una vez completado el desarrollo. En adultos no existe contraindicación por edad."
   - question: "¿Qué sucede cuando el paciente tiene poco hueso?"
-    answer: "Existen técnicas como la elevación de seno maxilar y la corticotomía con expansión de cresta para restablecer la anatomía ideal. La regeneración ósea tiene un porcentaje de éxito muy elevado."
+    answer: "Tener poco hueso no descarta los implantes de entrada, pero tampoco se puede determinar la solución sin estudiar el caso. Primero necesitamos una valoración con estudio 3D para medir la cantidad y la calidad del hueso disponible y revisar la zona donde iría cada implante. Con esa información te explicamos qué opciones pueden valorarse, qué implica cada una y si existe alguna limitación. Si hay una pérdida de hueso importante, puedes consultar cómo abordamos los implantes en casos complejos y solicitar una valoración individual."
   - question: "¿Puede haber rechazo de los implantes dentales?"
     answer: "Gracias al diseño actual de los implantes y a profesionales preparados, el porcentaje de éxito es prácticamente del 100%. Los implantes de titanio puro son altamente biocompatibles."
   - question: "¿Los implantes dentales afectan al gusto de las comidas?"
@@ -56,6 +57,10 @@ faq:
     answer: "Sí, los implantes son la mejor solución actual para reponer piezas ausentes. Son cómodos, duraderos y lo más parecido a un diente natural. Se adaptan a distintas necesidades: desde una pieza hasta la dentadura completa."
   - question: "¿Dónde ponéis implantes dentales en Sant Boi y qué horario tenéis?"
     answer: "En Centre Dental Basté, Carrer Riera Basté, 18-20 bajos, 08830 Sant Boi de Llobregat (Barcelona). Atendemos de lunes a viernes, de 9:00 a 20:00, a pacientes de Sant Boi, del Baix Llobregat, de Barcelona y del resto de Cataluña. La primera visita, con revisión y presupuesto, cuesta 60 € y se descuenta del tratamiento."
+  - question: "¿Cómo se elige el implante adecuado para cada paciente?"
+    answer: "No hay un implante que sirva para todos los casos. La elección depende del hueso disponible, la posición de la pieza que hay que reponer y el tipo de prótesis que irá encima, ya sea una corona unitaria o una rehabilitación de varias piezas. El estudio previo y la planificación permiten decidir estos aspectos antes de la intervención. En la valoración te explicamos qué opción recomendamos y por qué."
+  - question: "¿Cuánto puede durar un implante dental?"
+    answer: "Un implante bien planificado, colocado en la posición adecuada y con una carga controlada puede mantenerse durante muchos años, pero no puede garantizarse una duración concreta. Influyen la higiene diaria, la salud de las encías, las revisiones periódicas y hábitos como fumar o apretar los dientes. La prótesis que va sobre el implante también se desgasta con el uso y puede necesitar ajustes o reparaciones. El seguimiento periódico permite comprobar el estado del implante, la encía y la prótesis."
 
 ---
 ___

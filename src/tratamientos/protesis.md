@@ -75,6 +75,15 @@ Las prótesis removibles, como las dentaduras completas o parciales, pueden ser 
 
 [Más información sobre prótesis removibles](#)
 
+
+### Prótesis removibles sobre implantes (sobredentaduras)
+
+Una sobredentadura es una prótesis removible que, en vez de apoyarse únicamente en la encía, se sujeta a implantes colocados en el maxilar. El paciente puede retirarla para limpiarla. Los implantes mejoran su retención y estabilidad, por lo que se mueve menos al hablar y al masticar que una dentadura convencional.
+
+La prótesis se une a los implantes mediante un sistema de anclaje. El sistema, el número de implantes y su distribución se deciden en cada caso según el hueso disponible y las necesidades de la rehabilitación.
+
+Para mantenerla en buen estado hay que limpiar a diario la prótesis y la zona de los implantes, además de realizar revisiones periódicas para comprobar el ajuste y el estado de los anclajes. Si quieres comparar esta opción con las prótesis fijas, consulta [la landing general de implantes](/tratamientos/implantes-dentales-sant-boi-de-llobregat/).
+
 ### 3. Prótesis Combinadas
 
 Las prótesis combinadas son una solución híbrida que utiliza tanto elementos fijos como removibles. Este tipo de prótesis ofrece una mayor estabilidad y comodidad para el paciente.

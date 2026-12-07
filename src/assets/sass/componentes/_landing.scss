@@ -426,6 +426,21 @@
   font-family: "font-bold", Helvetica, Arial, sans-serif;
 }
 .aof-prep__desc { font-size: 14px; color: #666; line-height: 1.6; }
+.aof-prep__note {
+  max-width: 760px;
+  margin: 32px auto 0;
+  text-align: center;
+  font-size: 15px;
+  line-height: 1.7;
+  color: #555;
+}
+.aof-prep__note a {
+  color: var(--c-primary);
+  text-decoration: underline;
+  text-underline-offset: 3px;
+  font-weight: 500;
+}
+.aof-prep__note a:hover { opacity: .8; }
 
 /* ══ TESTIMONIOS EN VÍDEO · REELS VERTICALES ═══════════════════════ */
 .aof-reels {

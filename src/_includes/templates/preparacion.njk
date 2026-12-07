@@ -43,6 +43,9 @@
       </div>
 
     </div>
+    {% if preparacion_nota %}
+    <p class="aof-prep__note">{{ preparacion_nota | safe }}</p>
+    {% endif %}
   </div>
 </section>
 {% endif %}
