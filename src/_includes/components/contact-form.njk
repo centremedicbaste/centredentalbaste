@@ -47,11 +47,16 @@
          - origen-canal    instagram_ads | instagram | google_ads | google |
                            doctoralia | topdoctors | web
          - origen-campana  utm_campaign
-         Los dos últimos los rellena el script de abajo con la PRIMERA fuente
+         - procedencia     web de la que llegó la visita: el utm_source o, si
+                           no hay, el referente o el buscador (sin www).
+                           Vacío si entró directa. Citapanel lo usa para
+                           saber si vino de una IA (chatgpt.com, claude.ai…).
+         Los tres últimos los rellena el script de abajo con la PRIMERA fuente
          de la visita (sessionStorage), no con la última página vista. ── #}
     <input type="hidden" name="pagina-origen" class="js-pagina-origen" value="{{ global_index.url }}{{ page.url }}">
     <input type="hidden" name="origen-canal" class="js-origen-canal" value="">
     <input type="hidden" name="origen-campana" class="js-origen-campana" value="">
+    <input type="hidden" name="procedencia" class="js-procedencia" value="">
 
     <div class="row md:reverse">
         <div class="col-xs-12 col-md-6">
@@ -176,8 +181,10 @@
     var PROCEDENCIA = (function () {
         var CLAVE = 'baste_procedencia';
         try {
-            var guardada = sessionStorage.getItem(CLAVE);
-            if (guardada) return JSON.parse(guardada);
+            var guardada = JSON.parse(sessionStorage.getItem(CLAVE) || 'null');
+            // Las sesiones guardadas antes de existir 'procedencia' no lo
+            // traen: se recalcula desde 'baste_atrib'.
+            if (guardada && 'procedencia' in guardada) return guardada;
         } catch (e) {}
 
         var a = {};
@@ -213,7 +220,16 @@
           : /topdoctor/.test(refe)              ? 'topdoctors'
           : 'web';
 
-        var o = { canal: canal, campana: String(a.utm_campaign || '').slice(0, 160) };
+        // La web tal cual (chatgpt.com, gemini.google.com…), para que Citapanel
+        // pueda distinguir las visitas que llegan desde un asistente de IA.
+        var procedencia = String(a.utm_source || '').trim()
+            || String(a.referente || a.buscador || '').toLowerCase().replace(/^www\./, '');
+
+        var o = {
+            canal: canal,
+            campana: String(a.utm_campaign || '').slice(0, 160),
+            procedencia: procedencia.slice(0, 120)
+        };
         try { sessionStorage.setItem(CLAVE, JSON.stringify(o)); } catch (e) {}
         return o;
     })();
@@ -226,6 +242,7 @@
         pon('pagina-origen', window.location.origin + window.location.pathname);
         pon('origen-canal', PROCEDENCIA.canal);
         pon('origen-campana', PROCEDENCIA.campana);
+        pon('procedencia', PROCEDENCIA.procedencia);
     }
 
     function initForm(form) {

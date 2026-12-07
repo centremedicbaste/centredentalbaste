@@ -44,6 +44,11 @@ exports.handler = async (event) => {
     empresa: d.empresa,
     pagina: d.origen,
     origen: "web",
+    // De dónde llegó la visita (web o utm_source) y su canal y campaña.
+    // Con la procedencia, Citapanel marca los leads que vienen de una IA.
+    procedencia: d.procedencia,
+    "origen-canal": d["origen-canal"],
+    "origen-campana": d["origen-campana"],
     formulario: payload.form_name,
     // El id del envío: si Netlify reintenta, Citapanel no lo duplica
     referencia: payload.id ? `netlify:${payload.id}` : undefined,
