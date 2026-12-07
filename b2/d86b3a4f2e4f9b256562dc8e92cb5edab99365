@@ -1,0 +1,21 @@
+netlify/functions/submission-created.js
+  s_8e7efa909c0337::t_6d9bb77230b1a1 47-51
+src/_includes/components/contact-form.njk
+  s_8e7efa909c0337::t_5709e85ef0fae3 50-54,59,184-187,223-232,245
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "b2d86b3a4f2e4f9b256562dc8e92cb5edab99365",
+  "prompts": {},
+  "sessions": {
+    "s_8e7efa909c0337": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "3d5d8bf8-c3a1-4b7b-b8fa-4e53305aa89a",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "Manuel Ruiz Redondo <manuelruizredondo@gmail.com>"
+    }
+  }
+}
