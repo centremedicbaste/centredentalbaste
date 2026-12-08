@@ -180,11 +180,14 @@
     // en 'baste_atrib' y, si no existe, de la URL y el referente actuales.
     var PROCEDENCIA = (function () {
         var CLAVE = 'baste_procedencia';
+        // Sube cuando cambia el criterio del canal. Lo guardado con otra
+        // versión (o sin ninguna) se recalcula desde 'baste_atrib', que
+        // conserva el primer toque, para que la pestaña abierta no arrastre
+        // el canal antiguo.
+        var VERSION = 2;
         try {
             var guardada = JSON.parse(sessionStorage.getItem(CLAVE) || 'null');
-            // Las sesiones guardadas antes de existir 'procedencia' no lo
-            // traen: se recalcula desde 'baste_atrib'.
-            if (guardada && 'procedencia' in guardada) return guardada;
+            if (guardada && guardada.v === VERSION) return guardada;
         } catch (e) {}
 
         var a = {};
@@ -203,7 +206,10 @@
         var fuente = String(a.utm_source || '').toLowerCase().trim();
         var medio = String(a.utm_medium || '').toLowerCase().trim();
         var refe = String(a.referente || a.buscador || '').toLowerCase();
-        var dePago = Boolean(a.fbclid) || /cpc|ppc|paid|ads|paid_social/.test(medio);
+        // El fbclid solo no dice que sea un anuncio: Instagram y Facebook lo ponen
+        // también en los enlaces gratuitos (la bio, una historia). De pago es lo
+        // que lo dice el utm_medium, o lo que trae el gclid de Google Ads.
+        var dePago = /cpc|ppc|paid|ads|paid_social/.test(medio);
 
         var canal =
             /instagram|^ig$/.test(fuente)       ? (dePago ? 'instagram_ads' : 'instagram')
@@ -212,7 +218,7 @@
           : /doctoralia/.test(fuente)           ? 'doctoralia'
           : /topdoctor/.test(fuente)            ? 'topdoctors'
           : a.gclid                             ? 'google_ads'
-          : a.fbclid                            ? 'instagram_ads'
+          : a.fbclid                            ? (dePago ? 'instagram_ads' : 'instagram')
           : fuente                              ? 'web'
           : /instagram|facebook/.test(refe)     ? 'instagram'
           : /google|bing|duckduckgo|ecosia|yahoo|brave/.test(refe) ? 'google'
@@ -226,6 +232,7 @@
             || String(a.referente || a.buscador || '').toLowerCase().replace(/^www\./, '');
 
         var o = {
+            v: VERSION,
             canal: canal,
             campana: String(a.utm_campaign || '').slice(0, 160),
             procedencia: procedencia.slice(0, 120)
