@@ -32,6 +32,52 @@ compress = true
 # /contacta/ era el antiguo enlace del botón "Pide tu cita"
 # Landing del cóctel (3.er aniversario, 24/04/2026) retirada tras el evento.
 # Su señal se consolida en el hub de tratamientos de Centre Mèdic Basté.
+# =================================================================
+# Clúster de implantes: 7 posts de blog retirados -> 301 a su landing
+# final en un solo salto (plan SEO de implantes, dic 2026).
+# =================================================================
+[[redirects]]
+  from = "/blog/implantes-dentales-sant-boi/"
+  to = "/tratamientos/implantes-dentales-sant-boi-de-llobregat/"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/blog/implantologia-dental-en-sant-boi-de-llobregat/"
+  to = "/tratamientos/implantes-dentales-sant-boi-de-llobregat/"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/blog/ultima-tecnologia-para-implantes-dentales-en-sant-boi-de-llobregat/"
+  to = "/tratamientos/implantes-dentales-sant-boi-de-llobregat/"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/blog/implantes-barcelona/"
+  to = "/tratamientos/implantes-dentales-sant-boi-de-llobregat/"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/blog/precio-implantes-carga-inmediata/"
+  to = "/tratamientos/all-on-4-sant-boi-de-llobregat/"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/blog/lo-ultimo-en-dentadura-fijada-con-implantes-dentales-en-sant-boi-de-llobregat/"
+  to = "/tratamientos/all-on-4-sant-boi-de-llobregat/"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/blog/implantes-removibles-baratos-sant-boi-llobregat-barcelona/"
+  to = "/tratamientos/protesis/"
+  status = 301
+  force = true
+
 [[redirects]]
   from = "/coctel-medicina-estetica/"
   to = "https://centremedicbaste.com/tratamientos/"
@@ -151,13 +197,13 @@ compress = true
 
 [[redirects]]
   from = "/Implantologia-dental-en-Sant-Boi-de-Llobregat/"
-  to = "/blog/implantologia-dental-en-sant-boi-de-llobregat/"
+  to = "/tratamientos/implantes-dentales-sant-boi-de-llobregat/"
   status = 301
   force = true
 
 [[redirects]]
   from = "/Lo-ultimo-en-dentadura-fijada-con-implantes-dentales-en-Sant-Boi-de-Llobregat/"
-  to = "/blog/lo-ultimo-en-dentadura-fijada-con-implantes-dentales-en-sant-boi-de-llobregat/"
+  to = "/tratamientos/all-on-4-sant-boi-de-llobregat/"
   status = 301
   force = true
 
@@ -205,7 +251,7 @@ compress = true
 
 [[redirects]]
   from = "/Ultima-tecnologia-para-implantes-dentales-en-Sant-Boi-de-Llobregat/"
-  to = "/blog/ultima-tecnologia-para-implantes-dentales-en-sant-boi-de-llobregat/"
+  to = "/tratamientos/implantes-dentales-sant-boi-de-llobregat/"
   status = 301
   force = true
 
@@ -221,7 +267,7 @@ compress = true
 
 [[redirects]]
   from = "/implantes-de-carga-inmediata/"
-  to = "/blog/precio-implantes-carga-inmediata/"
+  to = "/tratamientos/all-on-4-sant-boi-de-llobregat/"
   status = 301
   force = true
 
@@ -278,7 +324,7 @@ compress = true
 
 [[redirects]]
   from = "/lo-ultimo-en-dentadura-fijada-con-implantes-dentales-en-sant-boi-de-llobregat/"
-  to = "/blog/lo-ultimo-en-dentadura-fijada-con-implantes-dentales-en-sant-boi-de-llobregat/"
+  to = "/tratamientos/all-on-4-sant-boi-de-llobregat/"
   status = 301
   force = true
 
@@ -320,13 +366,13 @@ compress = true
 
 [[redirects]]
   from = "/ultima-tecnologia-para-implantes-dentales-en-sant-boi-de-llobregat/"
-  to = "/blog/ultima-tecnologia-para-implantes-dentales-en-sant-boi-de-llobregat/"
+  to = "/tratamientos/implantes-dentales-sant-boi-de-llobregat/"
   status = 301
   force = true
 
 [[redirects]]
   from = "/implantes-dentales-sant-boi/"
-  to = "/blog/implantes-dentales-sant-boi/"
+  to = "/tratamientos/implantes-dentales-sant-boi-de-llobregat/"
   status = 301
   force = true
 
@@ -464,7 +510,7 @@ compress = true
 
 [[redirects]]
   from = "/implantologia-dental-en-sant-boi-de-llobregat/"
-  to = "/blog/implantologia-dental-en-sant-boi-de-llobregat/"
+  to = "/tratamientos/implantes-dentales-sant-boi-de-llobregat/"
   status = 301
   force = true
 
@@ -518,13 +564,13 @@ compress = true
 
 [[redirects]]
   from = "/puentes-coronas-dentales/implantes-barcelona/"
-  to = "/blog/implantes-barcelona/"
+  to = "/tratamientos/implantes-dentales-sant-boi-de-llobregat/"
   status = 301
   force = true
 
 [[redirects]]
   from = "/sirve-la-protesis-dental-removible/implantes-removibles-baratos-sant-boi-llobregat-barcelona/"
-  to = "/blog/implantes-removibles-baratos-sant-boi-llobregat-barcelona/"
+  to = "/tratamientos/protesis/"
   status = 301
   force = true
 
@@ -566,7 +612,7 @@ compress = true
 
 [[redirects]]
   from = "/implantes-de-carga-inmediata/precio-implantes-carga-inmediata/"
-  to = "/blog/precio-implantes-carga-inmediata/"
+  to = "/tratamientos/all-on-4-sant-boi-de-llobregat/"
   status = 301
   force = true
 
