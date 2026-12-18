@@ -65,7 +65,7 @@ Las enfermedades periodontales tratables por la periodoncia son la gingivitis y 
 
 La Gingivitis es la inflamación de la encía que rodea el diente con aumento del sangrado de la misma pero sin destrucción del tejido de soporte dentario (hueso, ligamento periodontal).
 
-[Más información sobre gingivitis](#)
+[Más información sobre gingivitis](https://centredentalbaste.com/tratamientos/tratamiento-encias/)
 
 ## 2. Periodontitis:
 
@@ -87,7 +87,7 @@ Es el raspado de diente o curetaje dental es un tipo de técnica dental que se e
 
 Se trata de una intervención quirúrgica con anestesia local utilizando técnicas de microcirugía. Está indicado para aquellos casos en que los dientes muestran la raíz por encías retraídas. Es necesario tomar encía del paladar e injertarla en la zona en la que pretendemos cubrir la raíz. Tiene un postoperatorio excelente y casi sin molestias.
 
-[Más información sobre injerto de encía](#)
+[Más información sobre injerto de encía](https://centredentalbaste.com/tratamientos/microcirugia-periodontal/)
 
 ### 3. Microcirugía periodontal:
 

@@ -90,5 +90,3 @@ Con las carillas dentales se consigue dar respuesta a las demandas, cada vez may
 ## Fundas y coronas de zirconio
 
 Las prótesis de zirconio son una forma de rehabilitación protésica con la máxima estética dental y prestaciones si la comparamos con las prótesis de metal-porcelana. El zirconio es un material de última tecnología para la estética dental en Sant Boi de Llobregat. También sirven para reemplazar antiguas prótesis que dejan ver la parte metálica o como fundas de dientes restaurados. Ofrecen una gran estética y naturalidad, comodidad y funcionalidad, un nivel óptimo de translucidez y son muy resistentes al desgaste.
-
-[Más información sobre fundas y coronas de zirconio](#)

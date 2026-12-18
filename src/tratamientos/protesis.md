@@ -88,8 +88,6 @@ Para mantenerla en buen estado hay que limpiar a diario la prótesis y la zona d
 
 Las prótesis combinadas son una solución híbrida que utiliza tanto elementos fijos como removibles. Este tipo de prótesis ofrece una mayor estabilidad y comodidad para el paciente.
 
-[Más información sobre prótesis combinadas](#)
-
 ## Beneficios de las Prótesis Dentales
 
 - Mejora de la estética dental y de la sonrisa.
