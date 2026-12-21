@@ -64,17 +64,11 @@ Las prótesis dentales son dispositivos diseñados para reemplazar dientes perdi
 
 Las prótesis fijas, como las coronas y los puentes, se cementan de manera permanente en los dientes existentes o en implantes dentales. Estas prótesis ofrecen una solución duradera y estable para la sustitución de dientes perdidos.
 
-[Más información sobre prótesis fijas](#)
-
-
 ![prótesis en Centre Dental Basté](/assets/static/images/blog/blog-inner/protesis-dental-fija-sant-boi-llobregat.webp)
 
 ### 2. Prótesis Removibles
 
 Las prótesis removibles, como las dentaduras completas o parciales, pueden ser retiradas y colocadas por el paciente. Son una opción flexible y económica para aquellos que necesitan reemplazar varios dientes.
-
-[Más información sobre prótesis removibles](#)
-
 
 ### Prótesis removibles sobre implantes (sobredentaduras)
 
