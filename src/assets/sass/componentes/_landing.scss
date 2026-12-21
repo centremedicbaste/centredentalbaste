@@ -737,5 +737,53 @@
 .local-sant-boi__zona { color: #666; line-height: 1.7; margin: 0; }
 .local-sant-boi a, .guias-relacionadas a { color: inherit; text-decoration: underline; text-underline-offset: 3px; }
 
+/* ══ LANDING DE URGENCIAS DENTALES ════════════════════════════════════
+   Reutiliza hero, tarjetas (aof-prep), pasos (aof-step) y FAQ (aof-faq).
+   Aquí solo lo específico: migas visibles, teléfono grande y enlaces. */
+.urg-breadcrumb {
+  display: block;
+  font-size: 12px;
+  letter-spacing: 3px;
+  text-transform: uppercase;
+  color: #8a6650; /* mismo marrón AA que .aof-eyebrow */
+  margin-bottom: 12px;
+}
+.urg-breadcrumb a { color: inherit; text-decoration: none; }
+.urg-breadcrumb a:hover { text-decoration: underline; text-underline-offset: 3px; }
+.urg-breadcrumb__sep { margin: 0 10px; }
+.urg-ctas { display: flex; flex-wrap: wrap; align-items: center; gap: 16px 24px; }
+.urg-phone {
+  display: block;
+  font-family: "golden-regular", Georgia, "Times New Roman", serif;
+  font-size: 32px;
+  line-height: 1.2;
+  color: var(--c-secondary);
+  text-decoration: none;
+  margin-bottom: 16px;
+}
+.urg-phone:hover { color: var(--c-primary); }
+.urg-card__text { font-size: 15px; line-height: 1.7; color: #4f4f4f; margin: 0; }
+.urg-card__text a,
+.urg-text a,
+.aof-step a,
+.aof-split .wmax-450 a { color: var(--c-primary); text-decoration: underline; text-underline-offset: 3px; }
+.urg-lead { max-width: 760px; margin: 0 auto 32px; text-align: center; }
+.urg-lead--steps { margin-top: 12px; margin-bottom: 0; }
+@media (min-width: 992px) { .urg-cards { grid-template-columns: repeat(3, 1fr); } }
+.urg-faq__h3 { display: inline; font: inherit; margin: 0; color: inherit; }
+.urg-text ul { padding-left: 20px; }
+.urg-text li { margin-bottom: 10px; }
+.urg-contacto-aviso { line-height: 1.6; }
+.urg-contacto-aviso a {
+  text-transform: none;
+  letter-spacing: 0;
+  font-size: inherit;
+  padding-bottom: 0;
+  color: var(--c-primary);
+  background-image: none;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
 .guias-relacionadas ul { padding-left: 20px; }
 .guias-relacionadas li { margin-bottom: 10px; line-height: 1.6; }

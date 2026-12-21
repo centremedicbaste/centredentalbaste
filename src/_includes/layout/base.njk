@@ -153,7 +153,8 @@
   }
   </script>
   {% endif %}
-  {% if page.url != '/' %}
+  {# breadcrumb_propio: la página emite su propio BreadcrumbList en su plantilla. #}
+  {% if page.url != '/' and not breadcrumb_propio %}
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",

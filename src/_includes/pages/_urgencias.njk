@@ -1,0 +1,281 @@
+---
+layout: layout/base.njk
+colorHeader: has-light-menu
+---
+{# ── Landing de servicio: urgencias dentales ─────────────────────────────
+   Plantilla propia (no de blog): sin fecha, categoría ni posts relacionados.
+   Prioriza la llamada; el formulario queda al final como vía secundaria.
+   Teléfonos, horario y dirección salen de global_index para que coincidan
+   siempre con la home y la página de contacto. #}
+{% set pageUrl = global_index.url ~ (page.url | url) %}
+{% set tel1 = global_index.telefono %}
+{% set tel2 = global_index.movil %}
+{% set tel1Href = 'tel:' ~ (tel1 | replace(' ', '')) %}
+{% set tel2Href = 'tel:' ~ (tel2 | replace(' ', '')) %}
+
+{# WebPage + Service + BreadcrumbList, enlazados a la entidad Dentist de la home. #}
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebPage",
+      "@id": "{{ pageUrl }}#webpage",
+      "url": "{{ pageUrl }}",
+      "name": {{ metaTitle | dump | safe }},
+      "description": {{ metaDescription | dump | safe }},
+      "inLanguage": "es-ES",
+      "publisher": { "@id": "{{ global_index.url }}/#organization" },
+      "about": { "@id": "{{ global_index.url }}/#organization" },
+      "breadcrumb": { "@id": "{{ pageUrl }}#breadcrumb" },
+      "mainEntity": { "@id": "{{ pageUrl }}#service" }
+    },
+    {
+      "@type": "Service",
+      "@id": "{{ pageUrl }}#service",
+      "name": "Dentista de urgencias en Sant Boi de Llobregat",
+      "serviceType": "Urgencias dentales",
+      "url": "{{ pageUrl }}",
+      "description": {{ metaDescription | dump | safe }},
+      "provider": {
+        "@type": "Dentist",
+        "@id": "{{ global_index.url }}/#organization",
+        "name": "{{ global_index.title }}",
+        "telephone": "{{ tel1 }}",
+        "address": {
+          "@type": "PostalAddress",
+          "streetAddress": "Carrer Riera Basté, 18-20 bajos",
+          "addressLocality": "Sant Boi de Llobregat",
+          "addressRegion": "Barcelona",
+          "postalCode": "08830",
+          "addressCountry": "ES"
+        }
+      },
+      "areaServed": { "@type": "City", "name": "Sant Boi de Llobregat" }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": "{{ pageUrl }}#breadcrumb",
+      "itemListElement": [
+        { "@type": "ListItem", "position": 1, "name": "Inicio", "item": "{{ global_index.url }}/" },
+        { "@type": "ListItem", "position": 2, "name": "Urgencias dentales en Sant Boi", "item": "{{ pageUrl }}" }
+      ]
+    }
+  ]
+}
+</script>
+{# FAQPage solo porque las preguntas y respuestas se muestran en la página. #}
+{% if faq %}
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {% for item in faq %}
+    {
+      "@type": "Question",
+      "name": {{ item.question | dump | safe }},
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": {{ item.answer | dump | safe }}
+      }
+    }{% if not loop.last %},{% endif %}
+    {% endfor %}
+  ]
+}
+</script>
+{% endif %}
+
+<!-- ══ 1 · HERO: teléfono y horario en la primera pantalla ═══════ -->
+<section class="aof-hero front-section" data-scroll-section>
+  <div class="aof-hero__bg">
+    <img src="/assets/static/images/blog/blog-inner/dentista-urgencias-clinica.webp" alt="" aria-hidden="true">
+  </div>
+  <div class="container-global mx-auto">
+    <div class="row align-middle">
+      <div class="col-xs-12 col-md-6 mb-32 md:mb-0">
+        <nav class="urg-breadcrumb" aria-label="Migas de pan">
+          <a href="/">Inicio</a><span class="urg-breadcrumb__sep" aria-hidden="true">›</span><span aria-current="page">Urgencias dentales en Sant Boi</span>
+        </nav>
+        <h1 class="fluid-3-l mb-16">Dentista de urgencias en Sant Boi de Llobregat</h1>
+        <p class="fluid-9-r mb-24">Si tienes un dolor de muelas que no te deja dormir, se te ha roto un diente o notas la cara inflamada, llámanos. En Centre Dental Basté te daremos cita lo antes posible, según disponibilidad y dentro del horario de clínica, para que un dentista valore qué está pasando y cómo aliviarlo.</p>
+        <div class="urg-ctas">
+          <a href="{{ tel1Href }}" class="btn btn-primary btn--big">LLAMAR AHORA</a>
+          <a href="/contacto/" class="link-line urg-cta-alt">Página de contacto</a>
+        </div>
+      </div>
+      <div class="col-xs-12 col-md-6 aof-hero__form-col">
+        <div class="aof-card">
+          <a class="urg-phone" href="{{ tel1Href }}">{{ tel1 }}</a>
+          <p class="urg-card__text">Llama ahora al <a href="{{ tel1Href }}">{{ tel1 }}</a> (también <a href="{{ tel2Href }}">{{ tel2 }}</a>) de lunes a viernes, de 09:00 a 20:00. O puedes encontrarnos en Carrer Riera Basté, 18-20 bajos, 08830 Sant Boi de Llobregat</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ══ 2 · CASOS ATENDIDOS (tarjetas) ════════════════════════════ -->
+<section class="aof-split front-section" data-scroll-section>
+  <div class="container-global mx-auto">
+    <div class="aof-prep__title-wrap">
+      <h2 class="fluid-5-l c-accent">Urgencias dentales que podemos valorar en la clínica</h2>
+    </div>
+    <p class="fluid-9-r urg-lead">Atendemos incidencias tanto de pacientes de la clínica como de personas que todavía no lo son. Estos son algunos ejemplos de situaciones por las que conviene llamarnos cuanto antes:</p>
+    <div class="aof-prep__grid urg-cards">
+      <div class="aof-prep__card">
+        <span class="aof-prep__name">Dolor dental urgente</span>
+        <p class="aof-prep__desc">Un dolor intenso o pulsátil, que empeora al morder, con el frío o el calor, o que aparece de noche.</p>
+      </div>
+      <div class="aof-prep__card">
+        <span class="aof-prep__name">Signos de posible infección dental</span>
+        <p class="aof-prep__desc">Inflamación en la encía o en la cara, mal sabor de boca persistente o un bulto cerca de un diente.</p>
+      </div>
+      <div class="aof-prep__card">
+        <span class="aof-prep__name">Fractura dental</span>
+        <p class="aof-prep__desc">Un diente roto, astillado o que se mueve después de un golpe, una caída o al morder algo duro.</p>
+      </div>
+      <div class="aof-prep__card">
+        <span class="aof-prep__name">Pérdida de un diente por traumatismo</span>
+        <p class="aof-prep__desc">Cuando una pieza se ha salido por completo tras un golpe.</p>
+      </div>
+      <div class="aof-prep__card">
+        <span class="aof-prep__name">Sangrado que no cede</span>
+        <p class="aof-prep__desc">En la encía o tras una extracción, aunque hayas hecho presión.</p>
+      </div>
+      <div class="aof-prep__card">
+        <span class="aof-prep__name">Molestias en un tratamiento reciente</span>
+        <p class="aof-prep__desc">Un empaste o una corona que se ha caído o roto.</p>
+      </div>
+    </div>
+    <p class="aof-prep__note">Cada caso es distinto y estos síntomas pueden tener causas diferentes. Solo un dentista puede decirte qué ocurre después de explorarte. Por ejemplo, una infección puede terminar en una <a href="/tratamientos/endodoncia-dental/">endodoncia</a> para salvar el diente, y un sangrado frecuente puede estar relacionado con la encía y requerir un <a href="/tratamientos/tratamiento-encias/">tratamiento periodontal</a>, pero eso se decide en consulta.</p>
+  </div>
+</section>
+
+<!-- ══ 3 · PROCESO (línea de pasos) ══════════════════════════════ -->
+<section class="aof-split bg-clear front-section" data-scroll-section>
+  <div class="container-global mx-auto">
+    <div class="row mb-40">
+      <div class="col-xs-12 text-center">
+        <h2 class="fluid-5-l c-accent">Cómo funciona la atención de urgencias</h2>
+        <p class="fluid-9-r urg-lead urg-lead--steps">Para que no esperes más de la cuenta ni te desplaces en balde, seguimos estos pasos:</p>
+      </div>
+    </div>
+    <div class="aof-steps__grid">
+      <div class="aof-step">
+        <span class="aof-step__num">1</span>
+        <h3 class="fluid-8-m mb-8">Llamas a la clínica</h3>
+        <p class="text-14-r">Nos explicas qué te ocurre y confirmamos qué disponibilidad hay en ese momento.</p>
+      </div>
+      <div class="aof-step">
+        <span class="aof-step__num">2</span>
+        <h3 class="fluid-8-m mb-8">Acordamos la visita</h3>
+        <p class="text-14-r">Te daremos cita lo antes posible según disponibilidad y dentro del horario de clínica. Llamar antes evita que te desplaces sin saber cuándo podremos atenderte.</p>
+      </div>
+      <div class="aof-step">
+        <span class="aof-step__num">3</span>
+        <h3 class="fluid-8-m mb-8">Valoración clínica</h3>
+        <p class="text-14-r">El dentista revisa la zona y, si hace falta, hace pruebas para entender el origen del problema.</p>
+      </div>
+      <div class="aof-step">
+        <span class="aof-step__num">4</span>
+        <h3 class="fluid-8-m mb-8">Medidas iniciales</h3>
+        <p class="text-14-r">El objetivo de esta primera visita es controlar el dolor o el sangrado y estabilizar la situación.</p>
+      </div>
+      <div class="aof-step">
+        <span class="aof-step__num">5</span>
+        <h3 class="fluid-8-m mb-8">Tratamiento definitivo, si procede</h3>
+        <p class="text-14-r">Algunos casos se resuelven en esa misma visita y otros necesitan más sesiones. Te explicamos las opciones y planificamos el tratamiento contigo. Puedes consultar los <a href="/tratamientos/">tratamientos dentales</a> que hacemos en la clínica.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ══ 4 · QUÉ HACER MIENTRAS LLEGA TU CITA (bloque de seguridad) ═ -->
+<section class="aof-split front-section" data-scroll-section>
+  <div class="container-5 mx-auto aof-content">
+    <div class="innermarkdown urg-text">
+      <h2 class="fluid-5-l c-accent">Qué hacer mientras llega tu cita</h2>
+      <p>Estas pautas no sustituyen la visita, pero pueden ayudarte a estar más cómodo hasta entonces:</p>
+      <ul>
+        <li><strong>Si hay dolor o inflamación:</strong> aplica frío por fuera de la mejilla, envuelto en un paño, en intervalos cortos. Evita el calor en la zona.</li>
+        <li><strong>Si sangra:</strong> muerde una gasa limpia haciendo presión firme durante unos minutos, sin escupir ni enjuagar con fuerza.</li>
+        <li><strong>Si se ha roto un diente:</strong> guarda el fragmento, enjuágate la boca con agua y evita masticar por ese lado.</li>
+        <li><strong>Si se ha salido un diente entero:</strong> cógelo por la corona, nunca por la raíz, no lo frotes y guárdalo en leche o en un recipiente con tu saliva. Llámanos enseguida, porque el tiempo cuenta.</li>
+        <li><strong>En general:</strong> mantén la higiene con suavidad, evita alimentos muy duros, muy fríos o muy calientes, y no te manipules la zona.</li>
+      </ul>
+      <p>No tomes medicación por tu cuenta. Si necesitas orientación para aliviar el dolor, consulta con tu médico o farmacéutico, sobre todo si tomas otros medicamentos o tienes alguna enfermedad. Si quieres ampliar información, tienes más consejos en nuestra guía sobre <a href="/blog/urgencias-dentales-en-sant-boi-de-llobregat/">qué se considera una urgencia dental</a>.</p>
+    </div>
+  </div>
+</section>
+
+<!-- ══ 5 · TU CLÍNICA EN SANT BOI ════════════════════════════════ -->
+<section class="aof-split bg-clear front-section" data-scroll-section>
+  <div class="container-global mx-auto">
+    <div class="row align-middle">
+      <div class="col-xs-12 col-md-6 mb-32 md:mb-0">
+        <div class="aof-split__img">
+          <img src="/assets/static/images/clinica-2.webp" alt="Clínica dental Centre Dental Basté en Sant Boi de Llobregat" loading="lazy">
+        </div>
+      </div>
+      <div class="col-xs-12 col-md-6">
+        <div class="wmax-450">
+          <h2 class="fluid-5-l mb-24 c-accent">Tu clínica dental en Sant Boi de Llobregat</h2>
+          <p class="fluid-9-r mb-16">Centre Dental Basté está en Carrer Riera Basté, 18-20 bajos, en Sant Boi de Llobregat. Llevamos más de 25 años atendiendo a pacientes de la ciudad y alrededores, y conocemos bien lo que supone llegar con dolor y sin saber qué esperar.</p>
+          <p class="fluid-9-r">Atendemos de lunes a viernes, de 09:00 a 20:00. Si te surge una urgencia en ese horario, llama al <a href="{{ tel1Href }}">{{ tel1 }}</a> o al <a href="{{ tel2Href }}">{{ tel2 }}</a> y te diremos cuándo puedes venir.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ══ 6 · PREGUNTAS FRECUENTES (visibles; alimentan el FAQPage) ══ -->
+{% if faq %}
+<section class="aof-split front-section" data-scroll-section>
+  <div class="container-3 mx-auto">
+    <div class="row mb-40">
+      <div class="col-xs-12 text-center">
+        <h2 class="fluid-5-l c-accent">Preguntas frecuentes sobre urgencias dentales</h2>
+      </div>
+    </div>
+    <div class="aof-faq">
+      {% for item in faq %}
+      <details class="aof-faq__item"{% if loop.first %} open{% endif %}>
+        <summary class="aof-faq__q"><h3 class="urg-faq__h3">{{ item.question }}</h3></summary>
+        <div class="aof-faq__a">{{ item.answer }}</div>
+      </details>
+      {% endfor %}
+    </div>
+  </div>
+</section>
+{% endif %}
+
+<!-- ══ 7 · CTA FINAL + FORMULARIO (vía secundaria) ═══════════════ -->
+<section class="aof-split bg-clear front-section" data-scroll-section>
+  <div class="container-global mx-auto">
+    <div class="row align-middle">
+      <div class="col-xs-12 col-md-6 mb-32 md:mb-0">
+        <h2 class="fluid-5-l c-accent mb-24">Llámanos si tienes una urgencia dental</h2>
+        <p class="fluid-9-r mb-24">Si tienes dolor, inflamación, un diente roto o un sangrado que no para, no esperes a que vaya a más. Llama al <a href="{{ tel1Href }}">{{ tel1 }}</a> de lunes a viernes, de 09:00 a 20:00, y te daremos cita lo antes posible según disponibilidad. También puedes encontrar todas las formas de <a href="/contacto/">contactar con Centre Dental Basté</a>.</p>
+        <a href="{{ tel1Href }}" class="btn btn-primary btn--big">LLAMAR AHORA</a>
+      </div>
+      <div class="col-xs-12 col-md-6 aof-hero__form-col">
+        <div class="aof-card">
+          <p class="aof-card__subtitle mb-24">Formulario de contacto</p>
+          {% set withEmpresa = false %}
+          {% set simpleLegal = true %}
+          {% set formId = "contactFormUrgencias" %}
+          {% set submitClass = "btn-primary btn--full" %}
+          {% set submitText  = "ENVIAR" %}
+          {% include "components/contact-form.njk" %}
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ══ 8 · CONTACTO + MAPA (compartida) ══════════════════════════ -->
+<div id="aof-contacto">
+  {% include "onepage/contacta_5.njk" %}
+</div>
+
+{% include "templates/footer_3.njk" %}

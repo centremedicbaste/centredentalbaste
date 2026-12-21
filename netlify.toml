@@ -305,12 +305,6 @@ compress = true
   force = true
 
 [[redirects]]
-  from = "/dentista-urgencias-sant-boi-de-llobregat/"
-  to = "/blog/dentista-urgencias-sant-boi-de-llobregat/"
-  status = 301
-  force = true
-
-[[redirects]]
   from = "/all-on-four/"
   to = "/blog/all-on-four/"
   status = 301
