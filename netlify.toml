@@ -143,7 +143,7 @@ compress = true
 
 [[redirects]]
   from = "/Dentista-de-urgencias-en-Sant-Boi-de-Llobregat/"
-  to = "/blog/dentista-de-urgencias-en-sant-boi-de-llobregat/"
+  to = "/dentista-urgencias-sant-boi-de-llobregat/"
   status = 301
   force = true
 
@@ -510,7 +510,20 @@ compress = true
 
 [[redirects]]
   from = "/dentista-de-urgencias-en-sant-boi-de-llobregat/"
-  to = "/blog/dentista-de-urgencias-en-sant-boi-de-llobregat/"
+  to = "/dentista-urgencias-sant-boi-de-llobregat/"
+  status = 301
+  force = true
+
+# Consolidación de urgencias: los dos artículos transaccionales pasan a la landing de servicio
+[[redirects]]
+  from = "/blog/dentista-urgencias-sant-boi-de-llobregat/"
+  to = "/dentista-urgencias-sant-boi-de-llobregat/"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/blog/dentista-de-urgencias-en-sant-boi-de-llobregat/"
+  to = "/dentista-urgencias-sant-boi-de-llobregat/"
   status = 301
   force = true
 
