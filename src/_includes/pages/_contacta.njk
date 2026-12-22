@@ -26,6 +26,8 @@ colorHeader: has-light-menu
     {% include "onepage/contacta_4.njk" %}
     {# Solo en /contacto/: aviso de urgencias junto a los teléfonos. #}
     {% set urgenciasAviso = true %}
+    {# Solo en /contacto/: horario de atención en la sección NAP. #}
+    {% set mostrarHorario = true %}
     {% include "onepage/contacta_5.njk" %}
 
   {% include "templates/footer_3.njk" %}
