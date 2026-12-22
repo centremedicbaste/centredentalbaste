@@ -13,7 +13,7 @@ colorHeader: has-light-menu
 {% set tel1Href = 'tel:' ~ (tel1 | replace(' ', '')) %}
 {% set tel2Href = 'tel:' ~ (tel2 | replace(' ', '')) %}
 
-{# WebPage + Service + BreadcrumbList, enlazados a la entidad Dentist de la home. #}
+{# WebPage + Service + BreadcrumbList, enlazados a la entidad local canónica (Dentist #dentist). #}
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -25,8 +25,8 @@ colorHeader: has-light-menu
       "name": {{ metaTitle | dump | safe }},
       "description": {{ metaDescription | dump | safe }},
       "inLanguage": "es-ES",
-      "publisher": { "@id": "{{ global_index.url }}/#organization" },
-      "about": { "@id": "{{ global_index.url }}/#organization" },
+      "publisher": { "@id": "{{ global_index.url }}/#dentist" },
+      "about": { "@id": "{{ global_index.url }}/#dentist" },
       "breadcrumb": { "@id": "{{ pageUrl }}#breadcrumb" },
       "mainEntity": { "@id": "{{ pageUrl }}#service" }
     },
@@ -37,20 +37,7 @@ colorHeader: has-light-menu
       "serviceType": "Urgencias dentales",
       "url": "{{ pageUrl }}",
       "description": {{ metaDescription | dump | safe }},
-      "provider": {
-        "@type": "Dentist",
-        "@id": "{{ global_index.url }}/#organization",
-        "name": "{{ global_index.title }}",
-        "telephone": "{{ tel1 }}",
-        "address": {
-          "@type": "PostalAddress",
-          "streetAddress": "Carrer Riera Basté, 18-20 bajos",
-          "addressLocality": "Sant Boi de Llobregat",
-          "addressRegion": "Barcelona",
-          "postalCode": "08830",
-          "addressCountry": "ES"
-        }
-      },
+      "provider": { "@id": "{{ global_index.url }}/#dentist" },
       "areaServed": { "@type": "City", "name": "Sant Boi de Llobregat" }
     },
     {

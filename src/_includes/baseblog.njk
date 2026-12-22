@@ -54,6 +54,8 @@
   <link rel="stylesheet" href="/assets/vendor/css/photoswipe-4.1.3.min.css">
   <!-- SEO y Open Graph -->
   <link rel="canonical" href="{{ global_index.url }}{{ (canonical or (page.url | url)) | lower }}" />
+  {# Entidad local canónica (Dentist #dentist), en todas las páginas. #}
+  {% include 'components/schema-dentist.njk' %}
   {% set cfg = global_index %}
   {% include 'atribucion.njk' %}
   {% include 'measurement.njk' %}

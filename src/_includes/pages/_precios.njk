@@ -20,11 +20,11 @@ colorHeader: has-light-menu
   "@id": "{{ global_index.url }}{{ page.url | url }}",
   "name": {{ metaTitle | dump | safe }},
   "description": {{ metaDescription | dump | safe }},
-  "isPartOf": { "@id": "{{ global_index.url }}/#organization" },
+  "isPartOf": { "@id": "{{ global_index.url }}/#dentist" },
   "about": {
     "@type": "Service",
     "name": "Primera visita de revisión y presupuesto",
-    "provider": { "@id": "{{ global_index.url }}/#organization" },
+    "provider": { "@id": "{{ global_index.url }}/#dentist" },
     "areaServed": { "@type": "City", "name": "Sant Boi de Llobregat" },
     "offers": {
       "@type": "Offer",

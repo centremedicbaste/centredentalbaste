@@ -14,20 +14,7 @@ colorHeader: has-light-menu
   "url": "{{ global_index.url }}{{ page.url | url }}",
   "procedureType": "{{ procedureType | default('http://schema.org/SurgicalProcedure') }}",
   "bodyLocation": "Mouth",
-  "provider": {
-    "@type": "Dentist",
-    "@id": "{{ global_index.url }}/#organization",
-    "name": "{{ global_index.title }}",
-    "telephone": "{{ global_index.telefono }}",
-    "address": {
-      "@type": "PostalAddress",
-      "streetAddress": "Carrer Riera Basté, 18-20 bajos",
-      "addressLocality": "Sant Boi de Llobregat",
-      "addressRegion": "Barcelona",
-      "postalCode": "08830",
-      "addressCountry": "ES"
-    }
-  }
+  "provider": { "@id": "{{ global_index.url }}/#dentist" }
 }
 </script>
 {# FAQPage va como entidad propia de la página y no colgada del
