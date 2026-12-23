@@ -154,7 +154,7 @@ compress = true
   force = true
 
 [[redirects]]
-  from = "/Sonrisas-perfectas-con-el-diseño-de-sonrisas/"
+  from = "/Sonrisas-perfectas-con-el-dise%C3%B1o-de-sonrisas/"
   to = "/blog/sonrisas-perfectas-con-el-diseño-de-sonrisas/"
   status = 301
   force = true
@@ -306,7 +306,7 @@ compress = true
 
 [[redirects]]
   from = "/all-on-four/"
-  to = "/blog/all-on-four/"
+  to = "/tratamientos/all-on-4-sant-boi-de-llobregat/"
   status = 301
   force = true
 
@@ -402,7 +402,7 @@ compress = true
 
 [[redirects]]
   from = "/all-on-four-la-mejor-solucion-para-tus-implantes/"
-  to = "/blog/all-on-four-la-mejor-solucion-para-tus-implantes/"
+  to = "/tratamientos/all-on-4-sant-boi-de-llobregat/"
   status = 301
   force = true
 
@@ -420,7 +420,7 @@ compress = true
 
 [[redirects]]
   from = "/descuento-en-ortodoncia/"
-  to = "/blog/descuento-en-ortodoncia/"
+  to = "/blog/"
   status = 301
   force = true
 
@@ -431,7 +431,7 @@ compress = true
   force = true
 
 [[redirects]]
-  from = "/el-centre-dimplantologia-i-ortodòncia-basté-ofereix-la-primera-visita-gratuïta-per-tal-que-la-ciutadania-no-descuidi-la-salut-dental/"
+  from = "/el-centre-dimplantologia-i-ortod%C3%B2ncia-bast%C3%A9-ofereix-una-primera-visita-gratu%C3%AFta/"
   to = "/blog/el-centre-dimplantologia-i-ortodòncia-basté-ofereix-la-primera-visita-gratuïta-per-tal-que-la-ciutadania-no-descuidi-la-salut-dental/"
   status = 301
   force = true
