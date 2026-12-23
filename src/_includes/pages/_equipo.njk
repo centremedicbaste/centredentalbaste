@@ -1,0 +1,110 @@
+---
+layout: layout/base.njk
+colorHeader: has-light-menu
+---
+{# ── Página /equipo/: hero (H1 + intro), parrilla de 10 profesionales y CTA final.
+   Cada card lleva solo foto, nombre (H3) y cargo (p); sin perfiles ni enlaces.
+   Datos y textos de las personas: src/_data/equipo.json. #}
+{% set pageUrl = global_index.url ~ (page.url | url) %}
+{% set imgBase = global_index.url ~ equipo.carpeta %}
+
+{# AboutPage + ItemList de Person + BreadcrumbList, conectados a la entidad local canónica (Dentist #dentist). #}
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "AboutPage",
+      "@id": "{{ pageUrl }}#webpage",
+      "url": "{{ pageUrl }}",
+      "name": "Equipo dental de Centre Dental Basté",
+      "description": {{ metaDescription | dump | safe }},
+      "inLanguage": "es-ES",
+      "about": { "@id": "{{ global_index.url }}/#dentist" },
+      "breadcrumb": { "@id": "{{ pageUrl }}#breadcrumb" },
+      "mainEntity": {
+        "@type": "ItemList",
+        "@id": "{{ pageUrl }}#equipo",
+        "numberOfItems": {{ equipo.personas | length }},
+        "itemListOrder": "https://schema.org/ItemListOrderAscending",
+        "itemListElement": [
+          {% for p in equipo.personas %}
+          {
+            "@type": "ListItem",
+            "position": {{ loop.index }},
+            "item": {
+              "@type": "Person",
+              "@id": "{{ pageUrl }}#{{ p.id }}",
+              "name": {{ p.nombre | dump | safe }},
+              "jobTitle": {{ p.cargo | dump | safe }},
+              "image": "{{ imgBase }}{{ p.archivo }}.webp",
+              "worksFor": { "@id": "{{ global_index.url }}/#dentist" }
+            }
+          }{% if not loop.last %},{% endif %}
+          {% endfor %}
+        ]
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": "{{ pageUrl }}#breadcrumb",
+      "itemListElement": [
+        { "@type": "ListItem", "position": 1, "name": "Inicio", "item": "{{ global_index.url }}/" },
+        { "@type": "ListItem", "position": 2, "name": "Equipo", "item": "{{ pageUrl }}" }
+      ]
+    }
+  ]
+}
+</script>
+
+<!-- ══ 1 · HERO (sin imagen de fondo) ════════════════════════════ -->
+<section class="aof-listing-hero team-hero front-section" data-scroll-section>
+  <div class="container-global mx-auto">
+    <nav class="team-breadcrumb" aria-label="Migas de pan">
+      <a href="/">Inicio</a><span class="team-breadcrumb__sep" aria-hidden="true">›</span><span aria-current="page">Equipo</span>
+    </nav>
+    <h1 class="fluid-3-l mb-16">Equipo dental de Centre Dental Basté</h1>
+    <p class="fluid-9-r mb-16">Detrás de cada visita a Centre Dental Basté hay un grupo de profesionales que te atienden. En esta página puedes ver quién forma parte del equipo.</p>
+    <p class="fluid-9-r">Y si lo que quieres es conocer el centro en sí, tienes más información en la página de <a href="/la-clinica/">la clínica Basté</a>.</p>
+  </div>
+</section>
+
+<!-- ══ 2 · PARRILLA DE PROFESIONALES ═════════════════════════════ -->
+<section class="aof-split front-section" aria-labelledby="equipo-profesionales" data-scroll-section>
+  <div class="container-global mx-auto">
+    <h2 id="equipo-profesionales" class="fluid-5-l c-accent text-center team-title">Profesionales de Centre Dental Basté</h2>
+    <ul class="team-grid list-clear">
+      {% for p in equipo.personas %}
+      <li class="team-grid__item">
+        <article id="{{ p.id }}" class="team-card">
+          <div class="team-card__photo">
+            <img src="{{ equipo.carpeta }}{{ p.archivo }}.webp"
+                 srcset="{{ equipo.carpeta }}{{ p.archivo }}-400.webp 400w, {{ equipo.carpeta }}{{ p.archivo }}-600.webp 600w, {{ equipo.carpeta }}{{ p.archivo }}.webp 800w"
+                 sizes="(min-width:1024px) 25vw, (min-width:768px) 33vw, (min-width:640px) 50vw, 100vw"
+                 width="800" height="1000"
+                 loading="{% if loop.index <= 4 %}eager{% else %}lazy{% endif %}"
+                 alt="{{ p.alt }}">
+          </div>
+          <div class="team-card__body">
+            <h3 class="team-card__name">{{ p.nombre }}</h3>
+            <p class="team-card__role">{{ p.cargo }}</p>
+          </div>
+        </article>
+      </li>
+      {% endfor %}
+    </ul>
+  </div>
+</section>
+
+<!-- ══ 3 · CTA FINAL ═════════════════════════════════════════════ -->
+<section class="aof-split bg-clear front-section" data-scroll-section>
+  <div class="container-global mx-auto">
+    <div class="team-cta">
+      <h2 class="fluid-5-l c-accent mb-24">Pide cita con Centre Dental Basté</h2>
+      <p class="fluid-9-r mb-32">Ya sabes quién forma el equipo y las áreas que aparecen en sus cargos. Si quieres reservar una visita, puedes hacerlo desde la agenda del centro. Si antes prefieres plantear una duda o contar tu caso, puedes escribir al centro desde la <a href="/contacto/">página de contacto</a>.</p>
+      <a href="/agenda/" class="btn btn-primary btn--big">Reservar cita en la agenda</a>
+    </div>
+  </div>
+</section>
+
+{% include "templates/footer_3.njk" %}

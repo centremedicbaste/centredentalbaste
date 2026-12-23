@@ -25,10 +25,22 @@
                     {# Una pagina en noindex no va en el menu: si no queremos que la
                        encuentren en Google, tampoco toca ofrecerla aqui. #}
                     {% if page.data.seccion and page.data.seccion != 'home' and 'noindex' not in (page.data.metaRobots | default('')) %}
-                        <li class="{% if page.data.seccion == 'Tratamientos' %}menu-item-has-children{% endif %}">
+                        {# "La clínica" pasa a desplegable (enlaza también /equipo/)
+                           solo cuando la página del equipo ya es indexable. #}
+                        {% set esClinicaDesplegable = page.url == '/la-clinica/' and equipo.indexar %}
+                        <li class="{% if page.data.seccion == 'Tratamientos' or esClinicaDesplegable %}menu-item-has-children{% endif %}">
                             <a href="{{ page.url }}">
                                 <span>{{ page.data.seccion }}</span>
                             </a>
+                            {% if esClinicaDesplegable %}
+                            <ul class="submenu">
+                                <li>
+                                    <a href="/equipo/">
+                                        <span>Equipo</span>
+                                    </a>
+                                </li>
+                            </ul>
+                            {% endif %}
                             {% if page.data.seccion == 'Tratamientos' %}
                             <ul class="submenu">
                                 {% for tratamiento in collections.tratamientos %}
@@ -85,6 +97,23 @@
                             </li>
                             {% endif %}
                         {% endfor %}
+                    </ul>
+                </li>
+                {% elif page.url == '/la-clinica/' and equipo.indexar %}
+                {# "La clínica" desplegable en móvil (enlaza también /equipo/)
+                   solo cuando la página del equipo ya es indexable. #}
+                <li class="menu-mobile-item-has-children pb-16">
+                    <button type="button" class="menu-mobile-toggle" aria-expanded="false" aria-controls="menu-mobile-la-clinica" data-menu-mobile-toggle>
+                        <span>{{ page.data.seccion }}</span>
+                        <svg class="menu-mobile-chevron" width="12" height="12" viewBox="0 0 12 12" fill="none" aria-hidden="true"><path d="M2.5 4.5L6 8l3.5-3.5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                    </button>
+                    <ul id="menu-mobile-la-clinica" class="menu-mobile-submenu list-clear" aria-hidden="true">
+                        <li class="menu-mobile-submenu-item">
+                            <a href="{{ page.url }}">{{ page.data.seccion }}</a>
+                        </li>
+                        <li class="menu-mobile-submenu-item">
+                            <a href="/equipo/">Equipo</a>
+                        </li>
                     </ul>
                 </li>
                 {% else %}

@@ -1,0 +1,90 @@
+/* ─────────────────────────────────────────────────────────────
+   Página /equipo/ (.team-*): hero sin imagen, parrilla de
+   profesionales (foto 4:5, nombre y cargo) y CTA final.
+   Mismos colores y tipografías que las landings (.aof-*).
+   ───────────────────────────────────────────────────────────── */
+
+/* Hero: hereda .aof-listing-hero; los párrafos pueden ser dos */
+.team-hero .fluid-9-r + .fluid-9-r { margin-top: 0; }
+.team-hero a { color: var(--c-primary); text-decoration: underline; text-underline-offset: 3px; }
+
+/* Migas de pan: mismo estilo que la landing de urgencias */
+.team-breadcrumb {
+  display: block;
+  font-size: 12px;
+  letter-spacing: 3px;
+  text-transform: uppercase;
+  color: #8a6650;
+  margin-bottom: 12px;
+}
+.team-breadcrumb a { color: inherit; text-decoration: none; }
+.team-breadcrumb a:hover { text-decoration: underline; text-underline-offset: 3px; }
+.team-breadcrumb__sep { margin: 0 10px; }
+
+/* Título de la parrilla */
+.team-title { margin-bottom: 40px; }
+
+/* Parrilla: 1 col, 2 desde 640px, 3 desde 768px, 4 desde 1024px.
+   Flex + justify-content:center para centrar las filas incompletas
+   (4+4+2, 3+3+3+1, 2+2+2+2+2) sin alterar el orden del DOM. */
+.team-grid {
+  --team-gap: 24px;
+  --team-cols: 1;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: var(--team-gap);
+  margin: 0;
+  padding: 0;
+}
+.team-grid__item {
+  flex: 0 0 calc((100% - var(--team-gap) * (var(--team-cols) - 1)) / var(--team-cols));
+  max-width: calc((100% - var(--team-gap) * (var(--team-cols) - 1)) / var(--team-cols));
+  margin: 0;
+}
+@media (min-width: 640px)  { .team-grid { --team-cols: 2; } }
+@media (min-width: 768px)  { .team-grid { --team-cols: 3; } }
+@media (min-width: 1024px) { .team-grid { --team-cols: 4; } }
+
+/* Card: foto 4:5 (object-fit cover, anclada arriba para no cortar la cabeza),
+   nombre en H3 y cargo en párrafo; sin truncar, se permiten dos líneas. */
+.team-card {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+  background: #fff;
+  border: 1px solid #e9e6e1;
+  border-radius: 16px;
+  overflow: hidden;
+}
+.team-card__photo {
+  aspect-ratio: 4 / 5;
+  overflow: hidden;
+  background: #f3f2f0;
+}
+.team-card__photo img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center top;
+}
+.team-card__body { padding: 20px 20px 24px; text-align: center; }
+.team-card__name {
+  font-size: 19px;
+  line-height: 1.3;
+  color: var(--c-secondary);
+  margin: 0 0 6px;
+  overflow-wrap: anywhere;
+}
+.team-card__role {
+  font-size: 14px;
+  line-height: 1.5;
+  color: #666;
+  margin: 0;
+  overflow-wrap: anywhere;
+}
+
+/* CTA final */
+.team-cta { max-width: 680px; margin: 0 auto; text-align: center; }
+.team-cta a:not(.btn) { color: var(--c-primary); text-decoration: underline; text-underline-offset: 3px; }

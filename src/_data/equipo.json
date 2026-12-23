@@ -1,0 +1,16 @@
+{
+  "indexar": true,
+  "carpeta": "/assets/static/images/equipo/",
+  "personas": [
+    { "id": "persona-miriam-lorca",     "nombre": "Dra. Miriam Lorca",     "cargo": "Ortodoncista y prostodoncista",              "archivo": "miriam-lorca-ortodoncista-prostodoncista-centre-dental-baste",   "alt": "Dra. Miriam Lorca, ortodoncista y prostodoncista de Centre Dental Basté" },
+    { "id": "persona-fabiola-gonzalez", "nombre": "Dra. Fabiola González", "cargo": "Odontopediatría y ortodoncia",               "archivo": "fabiola-gonzalez-odontopediatria-ortodoncia-centre-dental-baste", "alt": "Dra. Fabiola González, odontopediatría y ortodoncia de Centre Dental Basté" },
+    { "id": "persona-claudia-fabregas", "nombre": "Dra. Claudia Fábregas", "cargo": "Ortodoncista",                               "archivo": "claudia-fabregas-ortodoncista-centre-dental-baste",               "alt": "Dra. Claudia Fábregas, ortodoncista de Centre Dental Basté" },
+    { "id": "persona-alberto-munoz",    "nombre": "Dr. Alberto Muñoz",     "cargo": "Especialista en prótesis sobre implantes",   "archivo": "alberto-munoz-protesis-implantes-centre-dental-baste",            "alt": "Dr. Alberto Muñoz, especialista en prótesis sobre implantes de Centre Dental Basté" },
+    { "id": "persona-antonio-macias",   "nombre": "Dr. Antonio Macias",    "cargo": "Especialista en prótesis sobre implantes",   "archivo": "antonio-macias-protesis-implantes-centre-dental-baste",           "alt": "Dr. Antonio Macias, especialista en prótesis sobre implantes de Centre Dental Basté" },
+    { "id": "persona-melanie-taboada",  "nombre": "Melanie Taboada",       "cargo": "Higienista",                                 "archivo": "melanie-taboada-higienista-centre-dental-baste",                  "alt": "Melanie Taboada, higienista de Centre Dental Basté" },
+    { "id": "persona-lidia-lara",       "nombre": "Lidia Lara",            "cargo": "Auxiliar de clínica",                        "archivo": "lidia-lara-auxiliar-clinica-centre-dental-baste",                 "alt": "Lidia Lara, auxiliar de clínica de Centre Dental Basté" },
+    { "id": "persona-hector-cuenca",    "nombre": "Héctor Cuenca",         "cargo": "Auxiliar dental",                            "archivo": "hector-cuenca-auxiliar-dental-centre-dental-baste",               "alt": "Héctor Cuenca, auxiliar dental de Centre Dental Basté" },
+    { "id": "persona-juanjo-arebalo",   "nombre": "Juanjo Arebalo",        "cargo": "Asesor dental",                              "archivo": "juanjo-arebalo-asesor-dental-centre-dental-baste",                "alt": "Juanjo Arebalo, asesor dental de Centre Dental Basté" },
+    { "id": "persona-marisol-cabanas",  "nombre": "Marisol Cabañas",       "cargo": "Dirección y gerencia",                       "archivo": "marisol-cabanas-direccion-gerencia-centre-dental-baste",          "alt": "Marisol Cabañas, dirección y gerencia de Centre Dental Basté" }
+  ]
+}
